@@ -8,6 +8,7 @@ project: "small"
 cartridge: true
 thumbnail: "hard-flip/app-icon.png"
 link: "https://miguelsolorio.com/projects/hard-flip/"
+made_with: "Astra 6.3"
 _build:
   render: false
 ---
