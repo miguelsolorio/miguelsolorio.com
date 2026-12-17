@@ -3,7 +3,7 @@ Local interpretation of the supplied instruction books. Unofficial and approxima
 Geometry from the LDraw Parts Library (https://library.ldraw.org). Triangulated, indexed and compressed by Brickplay.
 CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ or CC BY 2.0 https://creativecommons.org/licenses/by/2.0/ as marked.
 
-Jurassic Park door emblem | Vector artwork from the supplied LEGO 77984 instruction book 1 cover.
+Jurassic Park door emblem | Vector artwork from the cover of instruction book 1 for set 77984.
 © Universal City Studios LLC and Amblin Entertainment, Inc. All Rights Reserved.
 
 1-16chrd.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
@@ -83,7 +83,7 @@ Jurassic Park door emblem | Vector artwork from the supplied LEGO 77984 instruct
 15712.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 1748.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 1751.dat | Author: Vincent Messenet [Cheenzo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
-18575.dat | Author: Merlijn Wissink [legolijntje] | !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+18575.dat | Author: Merlijn Wissink | !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 18646.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 18649.dat | Author: Owen Burgoyne [C3POwen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 18653.dat | Author: Rolf Osterthun [Rolf] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt

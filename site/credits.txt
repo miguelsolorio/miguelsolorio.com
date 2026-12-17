@@ -496,7 +496,7 @@ ldraw/parts/15460.dat — Philippe Hurbain [Philo] — CC BY 4.0
 ldraw/parts/15462.dat — Max Martin Richter [MMR1988] — CC BY 4.0
 ldraw/parts/15573.dat — Magnus Forsberg [MagFors] — CC BY 4.0
 ldraw/parts/15712.dat — Magnus Forsberg [MagFors] — CC BY 4.0
-ldraw/parts/18575.dat — Merlijn Wissink [legolijntje] — CC BY 2.0 and 4.0
+ldraw/parts/18575.dat — Merlijn Wissink — CC BY 2.0 and 4.0
 ldraw/parts/18654.dat — Owen Burgoyne [C3POwen] — CC BY 4.0
 ldraw/parts/18674.dat — Philippe Hurbain [Philo] — CC BY 4.0
 ldraw/parts/18677.dat — Owen Burgoyne [C3POwen] — CC BY 4.0

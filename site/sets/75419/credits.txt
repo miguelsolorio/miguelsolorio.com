@@ -1,9 +1,9 @@
-75419 Death Star – local study model for the six LEGO instruction books
+75419 Death Star – study model based on six instruction books
 Unofficial reconstruction. Sequence and part identification inferred from illustrated steps.
-Placement reference: Nachapon_Lego_Pinball, https://www.mecabricks.com/en/models/VyvnJBLpvl3/
+Placement reference: Nachapon (Mecabricks), https://www.mecabricks.com/en/models/VyvnJBLpvl3/
 Geometry from the LDraw Parts Library (https://library.ldraw.org), triangulated, indexed and compressed by Brickplay.
 CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ or CC BY 2.0 https://creativecommons.org/licenses/by/2.0/ as marked.
-Display plaque sampled from the supplied LEGO 75419 book 6, PDF p. 98. LEGO and Lucasfilm artwork belongs to its respective owners.
+Display plaque sampled from set 75419, instruction book 6, PDF p. 98. The publisher and Lucasfilm retain their respective rights to the artwork.
 
 1-16chrd.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 1-16cyli.dat | Author: Marc Klein [marckl] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
@@ -162,7 +162,7 @@ Display plaque sampled from the supplied LEGO 75419 book 6, PDF p. 98. LEGO and 
 24316.dat | Author: Owen Burgoyne [C3POwen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 2445.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 2449.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
-2453b.dat | Author: Merlijn Wissink [legolijntje] | !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+2453b.dat | Author: Merlijn Wissink | !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
 2454.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 2456.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
 24593.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
