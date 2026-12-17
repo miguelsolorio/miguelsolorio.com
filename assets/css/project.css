@@ -287,6 +287,9 @@
     border-radius: .875rem;
     margin-inline: auto;
   }
+  #side-projects #brickplay img {
+    border-radius: 0;
+  }
   .side-project-title {
     @apply font-bold text-slate-800 m-0;
     margin-top: .75rem;
