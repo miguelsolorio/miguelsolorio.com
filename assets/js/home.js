@@ -73,7 +73,7 @@ if (portfolioTerminal) {
         { name: 'Paster', description: 'fill your text layers from a list, one line at a time', url: 'https://www.figma.com/community/plugin/1668696147027080221/paster' },
         { name: 'Contrast Grid', description: 'test color pairings against a matrix grid for accessible contrast', url: 'https://miguelsolorio.github.io/contrast-grid-editor/' },
         { name: 'Gradient Studio', description: 'generate soft gradient backgrounds for UI screenshots', url: 'https://miguelsolorio.github.io/gradient-studio/' },
-        { name: 'Brickplay', description: 'follow LEGO builds one brick at a time in 3D', url: 'https://miguelsolorio.com/projects/brickplay/' }
+        { name: 'Brickplay', description: 'explore 3D models one brick at a time', url: 'https://miguelsolorio.com/projects/brickplay/' }
       ]
     }
   ];
