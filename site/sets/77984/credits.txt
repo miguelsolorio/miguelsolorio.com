@@ -1,0 +1,842 @@
+Jurassic Park Jeep Wrangler 77984
+Local interpretation of the supplied instruction books. Unofficial and approximate.
+Geometry from the LDraw Parts Library (https://library.ldraw.org). Triangulated, indexed and compressed by Brickplay.
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ or CC BY 2.0 https://creativecommons.org/licenses/by/2.0/ as marked.
+
+Jurassic Park door emblem | Vector artwork from the supplied LEGO 77984 instruction book 1 cover.
+© Universal City Studios LLC and Amblin Entertainment, Inc. All Rights Reserved.
+
+1-16chrd.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-16cyli.dat | Author: Marc Klein [marckl] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-16cylo.dat | Author: Max Martin Richter [MMR1988] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-16edge.dat | Author: Marc Klein [marckl] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-16ndis.dat | Author: Niels Karsdorp [nielsk] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-16ring19.dat | Author: Alex Taylor [anathema] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-16ring3.dat | Author: Steve Bliss [sbliss] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-16ring4.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-16stud4.dat | Author: Massimo Maso [Sirio] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-16tang.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-16tndis.dat | Author: Massimo Maso [Sirio] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-4chrd.dat | Author: Max Martin Richter [MMR1988] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-4chrde.dat | Author: Jeff Jones [notmaster] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-4con10.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-4con3.dat | Author: Steve Bliss [sbliss] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-4con4.dat | Author: Steve Bliss [sbliss] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-4con7.dat | Author: Franklin W. Cain [fwcain] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-4con8.dat | Author: Franklin W. Cain [fwcain] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-4cylc.dat | Author: Mark Kennedy [mkennedy] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-4cyli.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-4cylo.dat | Author: Max Martin Richter [MMR1988] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-4cyls.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-4cyls2.dat | Author: Chris Dee [cwdee] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-4cylse.dat | Author: Peter Blomberg [WUIt] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-4disc.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-4edge.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-4ndis.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-4ring1.dat | Author: Chris Dee [cwdee] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-4ring10.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-4ring12.dat | Author: Franklin W. Cain [fwcain] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-4ring2.dat | Author: Franklin W. Cain [fwcain] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-4ring3.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-4ring4.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-4stud4.dat | Author: Massimo Maso [Sirio] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-4tang.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-8chrd.dat | Author: Orion Pobursky [OrionP] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-8con3.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-8cyli.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-8cylo.dat | Author: Tim Gould [timgould] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-8cyls.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-8cyls2.dat | Author: Paul Easter [pneaster] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-8disc.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-8edge.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-8ering.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-8ndis.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-8ring13.dat | Author: Evert-Jan Boer [ejboer] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-8ring18.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-8ring19.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-8ring3.dat | Author: Paul Easter [pneaster] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-8ring35.dat | Author: Evert-Jan Boer [ejboer] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-8ring8.dat | Author: Paul Easter [pneaster] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-8ring9.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-8sphe.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1-8tndis.dat | Author: Massimo Maso [Sirio] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+10247.dat | Author: Chris Dee [cwdee] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+10884.dat | Author: Massimo Maso [Sirio] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+11090.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+11203.dat | Author: Rolf Osterthun [Rolf] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+11211.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+11214.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1126.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+11458.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+11476.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+11477.dat | Author: Owen Burgoyne [C3POwen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+12885.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+14417.dat | Author: Owen Burgoyne [C3POwen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+14719.dat | Author: Max Martin Richter [MMR1988] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+15068.dat | Author: Owen Burgoyne [C3POwen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+15207.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+15395.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+15460.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+15535.dat | Author: Max Martin Richter [MMR1988] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+15573.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+15672.dat | Author: Remco Canten [rempie] | !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+15712.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1748.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1751.dat | Author: Vincent Messenet [Cheenzo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+18575.dat | Author: Merlijn Wissink [legolijntje] | !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+18646.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+18649.dat | Author: Owen Burgoyne [C3POwen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+18653.dat | Author: Rolf Osterthun [Rolf] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+18654.dat | Author: Owen Burgoyne [C3POwen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+18674.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+1927.dat | Author: Orion Pobursky [OrionP] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2-4chrd.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2-4con0.dat | Author: Michael Heidemann [mikeheide] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2-4con1.dat | Author: Mark Kennedy [mkennedy] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2-4con10.dat | Author: Michael Heidemann [mikeheide] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2-4con3.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2-4con4.dat | Author: Mark Kennedy [mkennedy] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2-4cylc.dat | Author: Alex Taylor [anathema] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2-4cyli.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2-4cylo.dat | Author: Max Martin Richter [MMR1988] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2-4cyls.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2-4disc.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2-4edge.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2-4ndis.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2-4ring1.dat | Author: Chris Dee [cwdee] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2-4ring18.dat | Author: Michael Heidemann [mikeheide] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2-4ring19.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2-4ring2.dat | Author: Chris Dee [cwdee] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2-4ring3.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2-4ring4.dat | Author: Paul Easter [pneaster] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2-4ring6.dat | Author: Niels Karsdorp [nielsk] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2-4ring8.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2-4ring9.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2-4stud4.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2-4stud4t45.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2-8sphe.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+20482.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+22961.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+23443.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2357.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+23969.dat | Author: Owen Burgoyne [C3POwen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2412b.dat | Author: Guy Vivan [guyvivan] | !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+2420.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+24246.dat | Author: Owen Burgoyne [C3POwen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2429.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+24299.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2430.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+24307.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2431.dat | Author: Santeri Piippo [arezey] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2445.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2456.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2465.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2476a.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+25214.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+25269.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+26047.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2653.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2654.dat | Author: [PTadmin] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2654a.dat | Author: Evert-Jan Boer [ejboer] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+26601.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+26603.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+27261.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2730.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2736.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2741.dat | Author: Donald Sutter [technog] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+27507.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+28192.dat | Author: Owen Burgoyne [C3POwen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+2877.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+29119.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+29120.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-16chrd.dat | Author: Niels Karsdorp [nielsk] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-16con3.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-16cyli.dat | Author: Mark Kennedy [mkennedy] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-16cylo.dat | Author: J.C. Tchang [tchang] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-16cyls.dat | Author: Niels Karsdorp [nielsk] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-16cys2.dat | Author: Donald Sutter [technog] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-16edge.dat | Author: Donald Sutter [technog] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-16ndis.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-16ring2.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-16ring3.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-16ring8.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-16ring9.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-16stud4.dat | Author: Massimo Maso [Sirio] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-16tang.dat | Author: Massimo Maso [Sirio] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-16tndis.dat | Author: Massimo Maso [Sirio] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-4chrd.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-4cyli.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-4cylo.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-4disc.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-4edge.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-4ndis.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-4ring1.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-4ring2.dat | Author: Mark Kennedy [mkennedy] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-4ring3.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-4ring4.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-8chrd.dat | Author: Donald Sutter [technog] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-8con3.dat | Author: Ulrich Röder [UR] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-8cyli.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-8cyls.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-8edge.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-8ndis.dat | Author: Alex Taylor [anathema] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-8ring12.dat | Author: Niels Karsdorp [nielsk] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3-8ring2.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3001.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3002.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3004.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3005.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3006.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3007.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3008.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3009.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3010.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3020.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3021.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3022.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3023.dat | Author: Orion Pobursky [OrionP] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+30236.dat | Author: Steve Bliss [sbliss] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3023b.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3024.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3030.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3031.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3032.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3034.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3035.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+30357.dat | Author: Vincent Messenet [Cheenzo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3036.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+30383.dat | Author: John Van Zwieten [jvan] | !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+3039.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+30395.dat | Author: Michael Heidemann [mikeheide] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3040b.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+30414.dat | Author: R. M. Rodinsky [dublar] | !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+30503.dat | Author: Ronald Scott Moody [rmoody] | !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+30565.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3062b.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3068b.dat | Author: Takeshi Takahashi [RainbowDolphin] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3069b.dat | Author: Santeri Piippo [arezey] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3070b.dat | Author: Chris Dee [cwdee] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3167.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+31794.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+32005.dat | Author: Donald Sutter [technog] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+32013.dat | Author: Lutz Uhlmann [El-Lutzo] | !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+32018.dat | Author: Remco Braak [remco1974] | !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+32019.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+32028.dat | Author: Remco Braak [remco1974] | !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+32034.dat | Author: Lutz Uhlmann [El-Lutzo] | !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+32062.dat | Author: Steve Bliss [sbliss] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+32064a.dat | Author: Lutz Uhlmann [El-Lutzo] | !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+32123b.dat | Author: J.C. Tchang [tchang] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+32126.dat | Author: Guy Vivan [guyvivan] | !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+32184.dat | Author: Jeff Boen [onyx] | !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+32270.dat | Author: Marc Klein [marckl] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+32316.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+32523.dat | Author: Tim Gould [timgould] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+32532.dat | Author: [PTadmin] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+32532a.dat | Author: Marc Klein [marckl] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+32607.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+32828.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+32952.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3326b.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+33320.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3386.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+33909.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3396.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3460.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3484.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+35480.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+35787.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3622.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3623.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3626c.dat | Author: J.C. Tchang [tchang] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3665.dat | Author: [PTadmin] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3665a.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3666.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3673.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+36752a.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+36841.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3700.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3703.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3705.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3710.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3713.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+37352.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3747b.dat | Author: Max Martin Richter [MMR1988] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3749.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+37695.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+37762.dat | Author: Niklas Buchmann [NiklasB] | !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+3795.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3815.dat | Author: Steve Bliss [sbliss] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3815c01.dat | Author: Steve Bliss [sbliss] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3816.dat | Author: Steve Bliss [sbliss] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3817.dat | Author: Steve Bliss [sbliss] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3818.dat | Author: Chris Dee [cwdee] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3819.dat | Author: Chris Dee [cwdee] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3820.dat | Author: Orion Pobursky [OrionP] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3832.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3937.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3938.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+3957b.dat | Author: Greg Teft [gregteft] | !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+4-4con0.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4con1.dat | Author: Steve Bliss [sbliss] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4con12.dat | Author: Orion Pobursky [OrionP] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4con13.dat | Author: Michael Heidemann [mikeheide] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4con18.dat | Author: Niels Karsdorp [nielsk] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4con19.dat | Author: Niels Karsdorp [nielsk] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4con2.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4con24.dat | Author: Michael Heidemann [mikeheide] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4con3.dat | Author: Niels Karsdorp [nielsk] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4con4.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4con5.dat | Author: Niels Karsdorp [nielsk] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4con6.dat | Author: Niels Karsdorp [nielsk] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4con7.dat | Author: Niels Karsdorp [nielsk] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4con8.dat | Author: Steve Bliss [sbliss] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4cyl1sph2.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4cylc.dat | Author: Alex Taylor [anathema] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4cyli.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4cylo.dat | Author: Mark Kennedy [mkennedy] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4cyls.dat | Author: Donald Sutter [technog] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4cylse.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4disc.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4edge.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4ering.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4ndis.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4ring1.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4ring11.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4ring12.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4ring14.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4ring16.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4ring17.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4ring2.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4ring3.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4ring4.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4ring6.dat | Author: Mark Kennedy [mkennedy] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4ring7.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4ring8.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-4ring9.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4-8sphe.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4006.dat | Author: John Van Zwieten [jvan] | !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+4032a.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+40490.dat | Author: Ross Crawford [rosco] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4070.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4073.dat | Author: [PTadmin] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4162.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+41677.dat | Author: Orion Pobursky [OrionP] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4274.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4282.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+42924.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4304.dat | Author: Max Martin Richter [MMR1988] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+43093.dat | Author: Donald Sutter [technog] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4367.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+44294.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+44567b.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+44728.dat | Author: Brent Jackson [bjackson] | !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+4477.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+44861.dat | Author: Vincent Messenet [Cheenzo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4519.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4522.dat | Author: John Van Zwieten [jvan] | !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+4592.dat | Author: Steve Bliss [sbliss] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4592c01.dat | Author: Franklin W. Cain [fwcain] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4593.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4697b.dat | Author: Marc Klein [marckl] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+4740.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-12chrd.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-12cyli.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-12cylo.dat | Author: Max Martin Richter [MMR1988] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-12edge.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-12ring13.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-12ring14.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-12ring28.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-12ring29.dat | Author: Max Martin Richter [MMR1988] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-16chrd.dat | Author: Michael Heidemann [mikeheide] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-16cyli.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-16cylo.dat | Author: Max Martin Richter [MMR1988] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-16edge.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-16ring60.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-24chrd.dat | Author: Alex Taylor [anathema] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-24cyli.dat | Author: Niels Karsdorp [nielsk] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-24cylo.dat | Author: Max Martin Richter [MMR1988] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-24edge.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-24ring60.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-48chrd.dat | Author: N. W. Perry [Plastikean] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-48cyli.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-48cylo.dat | Author: Max Martin Richter [MMR1988] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-48edge.dat | Author: Alex Taylor [anathema] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-4chrd.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-4con14.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-4con23.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-4cyli.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-4cylo.dat | Author: Max Martin Richter [MMR1988] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-4disc.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-4edge.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-4ndis.dat | Author: Franklin W. Cain [fwcain] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-4ring3.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-8chrd.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-8cyli.dat | Author: Steve Bliss [sbliss] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/1-8edge.dat | Author: [PTadmin] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/3-16cyli.dat | Author: Mark Kennedy [mkennedy] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/3-16cylo.dat | Author: Max Martin Richter [MMR1988] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/3-16edge.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/3-16ndis.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/4-4aring.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/4-4con2.dat | Author: Niels Karsdorp [nielsk] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/4-4con24.dat | Author: Mark Kennedy [mkennedy] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/4-4con3.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/4-4con30.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/4-4con41.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/4-4cyli.dat | Author: Paul Easter [pneaster] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/4-4disc.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/4-4edge.dat | Author: Paul Easter [pneaster] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/4-4ring10.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/4-4ring12.dat | Author: Mark Kennedy [mkennedy] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/4-4ring2.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/4-4ring21.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/4-4ring22.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/4-4ring4.dat | Author: Mark Kennedy [mkennedy] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/4-4ring7.dat | Author: Mark Kennedy [mkennedy] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/5-24cyli.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/5-24cylo.dat | Author: Max Martin Richter [MMR1988] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/5-24edge.dat | Author: Paul Easter [pneaster] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48/5-48chrd.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+48336.dat | Author: Guy Vivan [guyvivan] | !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+4865b.dat | Author: Rolf Osterthun [Rolf] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+49307.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+49311.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+5-16cyli.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+5-16cylo.dat | Author: Max Martin Richter [MMR1988] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+5-16edge.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+5-16ndis.dat | Author: Max Martin Richter [MMR1988] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+5-16ring5.dat | Author: Alex Taylor [anathema] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+5-8cyli.dat | Author: Mark Kennedy [mkennedy] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+5-8cylo.dat | Author: J.C. Tchang [tchang] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+5-8edge.dat | Author: Mark Kennedy [mkennedy] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+50340.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+5091.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+5092.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+50950.dat | Author: Orion Pobursky [OrionP] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+5264.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+53451.dat | Author: Andreas Weissenburg [grubaluk] | !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+53923.dat | Author: Max Martin Richter [MMR1988] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+54200.dat | Author: Orion Pobursky [OrionP] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+55013.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+5520.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+57360.dat | Author: Max Martin Richter [MMR1988] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+57520.dat | Author: Donald Sutter [technog] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+5841.dat | Author: Jeff Jones [notmaster] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+5842.dat | Author: Peter Grass [Evilspyre] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+5848.dat | Author: Rene Rechthaler [Blechtaler] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+5849.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+5906.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+5907.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+59426.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+59443.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+60470b.dat | Author: Max Martin Richter [MMR1988] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+60478.dat | Author: Michael Heidemann [mikeheide] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+60479.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+60484.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+60485.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+60592.dat | Author: Michael Heidemann [mikeheide] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+60601.dat | Author: Michael Heidemann [mikeheide] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+60897.dat | Author: Owen Burgoyne [C3POwen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+6112.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+61252.dat | Author: Max Martin Richter [MMR1988] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+61332.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+6134.dat | Author: Chris Böhnke [KnightOfTarenta] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+61409.dat | Author: Tim Gould [timgould] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+6141.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+61482.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+6190.dat | Author: Orion Pobursky [OrionP] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+61903.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+62462.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+62519.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+62520.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+6267.dat | Author: Steve Bliss [sbliss] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+63864.dat | Author: Tim Gould [timgould] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+63868.dat | Author: Alex Taylor [anathema] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+63965.dat | Author: El'dar Ismagilov [Eldar] | !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+65249.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+65304.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+6536.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+65487.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+65509.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+6628.dat | Author: William Howard [WilliamH] | !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+6636.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+66906.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+67095.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+68495p05.dat | Author: Peter Grass [Evilspyre] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+69729.dat | Author: Vincent Messenet [Cheenzo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+69819.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+7-16cyli.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+7-16disc.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+7-16edge.dat | Author: Orion Pobursky [OrionP] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+7-16ndis.dat | Author: Alex Taylor [anathema] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+7-16ring17.dat | Author: Max Martin Richter [MMR1988] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+7126.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+73562.dat | Author: Vincent Messenet [Cheenzo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+73825.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+73983.dat | Author: Chris Dee [cwdee] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+76959.dat | Author: Florent Faramond [Makou] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+77845.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+77850.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+78256.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+78258.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+7826.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+7828.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+7829.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+78329.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+7835.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+78666.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+79194.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+79389.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+79491.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+79743.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+8-8sphe.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+8/1-4chrd.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+8/1-4cyli.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+8/1-4cylo.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+8/1-4cyls.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+8/1-4edge.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+8/1-4ndis.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+8/1-8sphe.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+8/2-4chrd.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+8/2-4cyli.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+8/2-4cylo.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+8/2-4cyls.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+8/2-4edge.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+8/2-4ndis.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+8/3-8chrd.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+8/3-8cyli.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+8/3-8cylo.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+8/3-8edge.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+8165.dat | Author: Rene Rechthaler [Blechtaler] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+85861.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+85984.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+85984pc1.dat | Author: Bertrand Lequy [Berth] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+86652.dat | Author: Santeri Piippo [arezey] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+86996.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+87079.dat | Author: Tim Gould [timgould] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+87083.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+87087.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+87580.dat | Author: Joerg Sommerer [Brickaneer] | !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+87761.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+87994.dat | Author: Chris Dee [cwdee] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+88072.dat | Author: Guy Vivan [guyvivan] | !LICENSE Licensed under CC BY 2.0 and CC BY 4.0 : see CAreadme.txt
+90258.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+92585.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+93091.dat | Author: Takeshi Takahashi [RainbowDolphin] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+93273.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+95344.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+970c00.dat | Author: [PTadmin] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+973.dat | Author: Steve Bliss [sbliss] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+98138.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+99780.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+axl2ho10.dat | Author: Michael Heidemann [mikeheide] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+axl2hol2.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+axl2hol3.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+axl2hol8.dat | Author: Michael Heidemann [mikeheide] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+axl2hol9.dat | Author: Michael Heidemann [mikeheide] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+axl2hole.dat | Author: Steve Bliss [sbliss] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+axl3end.dat | Author: Max Martin Richter [MMR1988] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+axl3ho10.dat | Author: Santeri Piippo [arezey] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+axl3hol2.dat | Author: Santeri Piippo [arezey] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+axl3hol3.dat | Author: Santeri Piippo [arezey] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+axl3hol8.dat | Author: Santeri Piippo [arezey] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+axl3hol9.dat | Author: Santeri Piippo [arezey] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+axl3hole.dat | Author: J.C. Tchang [tchang] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+axl5end.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+axl5ho10.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+axl5hol8.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+axl5hol9.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+axleend2.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+axleend20.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+axleho10.dat | Author: Steve Bliss [sbliss] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+axleho12.dat | Author: Rene Rechthaler [Blechtaler] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+axlehol2.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+axlehol3.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+axlehol4.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+axlehol5.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+axlehol8.dat | Author: Steve Bliss [sbliss] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+axlehol9.dat | Author: Steve Bliss [sbliss] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+axlehole.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+beamhole.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+box.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+box0.dat | Author: Santeri Piippo [arezey] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+box2-11.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+box2-5.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+box2-7.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+box2-9.dat | Author: Mark Kennedy [mkennedy] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+box2-9p.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+box3-7a.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+box3u10p.dat | Author: Owen Burgoyne [C3POwen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+box3u2p.dat | Author: Niels Karsdorp [nielsk] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+box3u4a.dat | Author: Niels Karsdorp [nielsk] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+box3u4p.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+box3u5p.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+box3u6.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+box3u6a.dat | Author: Massimo Maso [Sirio] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+box3u8p.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+box4-1.dat | Author: Tore Eriksson [Tore_Eriksson] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+box4-2p.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+box4-3p.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+box4-4a.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+box4-5a.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+box4-7a.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+box4.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+box4o4a.dat | Author: Donald Sutter [technog] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+box4o8a.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+box4t.dat | Author: Tore Eriksson [Tore_Eriksson] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+box5-1.dat | Author: J.C. Tchang [tchang] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+box5-4a.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+box5.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+boxjcyl4.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+bump5000.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+bush.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+bush0.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+bush0a.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+bush1.dat | Author: Mark Kennedy [mkennedy] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+clh-base.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+clh-finger.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+clh10.dat | Author: Michael Heidemann [mikeheide] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+clh14.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+clh15.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+clh2.dat | Author: Donald Sutter [technog] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+clh2c.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+clh6.dat | Author: Chris Dee [cwdee] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+clh6c.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+clip13.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+clip5.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+clip6.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+confric11.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+confric3.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+confric4.dat | Author: Owen Burgoyne [C3POwen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+confricrib1.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+confricrib2.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+confricrib3.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+confricrib4.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+connect.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+connect2.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+connect8.dat | Author: Owen Burgoyne [C3POwen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+connectcollar2.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+connectcollar3.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+connectcollar4.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+connectcollar5.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+connectslit1.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+connectslit2.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+connhol2.dat | Author: Santeri Piippo [arezey] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+connhol3.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+connhole.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+cylj4x10.dat | Author: Max Martin Richter [MMR1988] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+cylj4x8.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+empty.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+fric.dat | Author: Owen Burgoyne [C3POwen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+hipstud.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+joint8ball.dat | Author: Tim Gould [timgould] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+knob1.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+npeghol2.dat | Author: Orion Pobursky [OrionP] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+npeghol7.dat | Author: Max Murtazin [SwampKryakwa] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+npeghol7a.dat | Author: Max Murtazin [SwampKryakwa] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+npeghole.dat | Author: Max Murtazin [SwampKryakwa] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+peghole.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+peghole2.dat | Author: Steve Bliss [sbliss] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+peghole3.dat | Author: Steve Bliss [sbliss] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+phandle1.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+phandle2.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+r04o1000.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+rect.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+rect1.dat | Author: Chris Dee [cwdee] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+rect2a.dat | Author: Chris Dee [cwdee] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+rect2p.dat | Author: Donald Sutter [technog] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+rect3.dat | Author: Mark Kennedy [mkennedy] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+recte3.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+recte4.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+ribt45.dat | Author: Mark Kennedy [mkennedy] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+ridgea.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+ridgee.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+ridges.dat | Author: Vincent Messenet [Cheenzo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+ridgesu.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/10884s01.dat | Author: Massimo Maso [Sirio] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/10884s02.dat | Author: Massimo Maso [Sirio] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/11203s01.dat | Author: Rolf Osterthun [Rolf] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/1126s01.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/11477s01.dat | Author: Owen Burgoyne [C3POwen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/14719s01.dat | Author: Max Martin Richter [MMR1988] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/15068s01.dat | Author: Owen Burgoyne [C3POwen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/15100s01.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/15535s01.dat | Author: Max Martin Richter [MMR1988] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/15535s02.dat | Author: Max Martin Richter [MMR1988] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/1748s01.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/1751s01.dat | Author: Vincent Messenet [Cheenzo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/18671s01.dat | Author: Vincent Messenet [Cheenzo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/1871s02.dat | Author: Rene Rechthaler [Blechtaler] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/22888s02.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/23969s01.dat | Author: Orion Pobursky [OrionP] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/24246s01.dat | Author: Owen Burgoyne [C3POwen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/24246s02.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/24299s01.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/2431s01.dat | Author: Santeri Piippo [arezey] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/2465s01.dat | Author: Michael Heidemann [mikeheide] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/25269s01.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/2654as01.dat | Author: Evert-Jan Boer [ejboer] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/26603s01.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/27507s01.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/28192s01.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3001s01.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3002s01.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3004s01.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3005s01.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3007s01.dat | Author: Michael Heidemann [mikeheide] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3008s01.dat | Author: Takeshi Takahashi [RainbowDolphin] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3009s01.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3010s01.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3023bs01.dat | Author: Massimo Maso [Sirio] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3024s01.dat | Author: Tore Eriksson [Tore_Eriksson] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/30395s01.dat | Author: Michael Heidemann [mikeheide] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3039s01.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3040s01.dat | Author: Orion Pobursky [OrionP] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/30565s01.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3062bs01.dat | Author: Takeshi Takahashi [RainbowDolphin] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3068bs01.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3069bs01.dat | Author: Santeri Piippo [arezey] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3070bs01.dat | Author: Chris Dee [cwdee] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3167s01.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/32005s01.dat | Author: Donald Sutter [technog] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/32013s01.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/32019s01.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/32020s01.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/32064s01.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/32269s01.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/32269s02.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/32316s01.dat | Author: Jens Brühl [jb70] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/32523s01.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/32532s01.dat | Author: Massimo Maso [Sirio] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/32532s02.dat | Author: Massimo Maso [Sirio] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/33320s01.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3396s01.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3396s02.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3460s01.dat | Author: Massimo Maso [Sirio] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3484s01.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/35787s01.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3622s01.dat | Author: Takeshi Takahashi [RainbowDolphin] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3623s01.dat | Author: Massimo Maso [Sirio] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3626cs01.dat | Author: J.C. Tchang [tchang] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3626cs02.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3665as01.dat | Author: Michael Heidemann [mikeheide] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3666s01.dat | Author: Massimo Maso [Sirio] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3710s01.dat | Author: Massimo Maso [Sirio] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/37352s01.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/37695s01.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3815s01.dat | Author: Steve Bliss [sbliss] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3816s01.dat | Author: Steve Bliss [sbliss] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3816s02.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3817s01.dat | Author: Steve Bliss [sbliss] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3818s01.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3818s02.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3818s03.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3818s04.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/3938s01.dat | Author: Chris Böhnke [KnightOfTarenta] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/4032s01.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/4162s01.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/4740s01.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/4865bs01.dat | Author: Damien Roux [Darats] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/49311s01.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/5092s01.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/50950s01.dat | Author: Rene Rechthaler [Blechtaler] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/51739s01.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/54200s01.dat | Author: Orion Pobursky [OrionP] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/5520s01.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/5520s02.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/57515s01.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/57515s02.dat | Author: Jens Brühl [jb70] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/57520s01.dat | Author: Donald Sutter [technog] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/57520s02.dat | Author: Donald Sutter [technog] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/5842s01.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/5848s01.dat | Author: Rene Rechthaler [Blechtaler] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/5849s01.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/5854s02.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/5854s03.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/5906s01.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/60601s01.dat | Author: Ulrich Röder [UR] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/63864s01.dat | Author: Ulrich Röder [UR] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/64781s02.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/6636s01.dat | Author: Takeshi Takahashi [RainbowDolphin] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/67095s01.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/68495s01.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/68495s02.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/69729s01.dat | Author: Vincent Messenet [Cheenzo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/7126s01.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/76959s01.dat | Author: Florent Faramond [Makou] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/77850s01.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/7825s03.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/7828s01.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/7835s01.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/7835s02.dat | Author: Gerald Lasser [GeraldLasser] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/7904s01.dat | Author: Vincent Messenet [Cheenzo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/79743s01.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/8165s01.dat | Author: Rene Rechthaler [Blechtaler] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/85984s01.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/87079s01.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/87761s01.dat | Author: Santeri Piippo [arezey] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/93091s01.dat | Author: Takeshi Takahashi [RainbowDolphin] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/93091s02.dat | Author: Takeshi Takahashi [RainbowDolphin] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/93273s01.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/973s01.dat | Author: Steve Bliss [sbliss] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/98138s01.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/98138s02.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+s/99206s01.dat | Author: Max Martin Richter [MMR1988] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stud.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stud10.dat | Author: Orion Pobursky [OrionP] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stud2.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stud2a.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stud2s.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stud2s2.dat | Author: Owen Burgoyne [C3POwen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stud2s2e.dat | Author: Owen Burgoyne [C3POwen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stud3.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stud3a.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stud4.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stud4a.dat | Author: James Jessiman | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stud4h.dat | Author: Tim Gould [timgould] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stud4o.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stud4od.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stud6a.dat | Author: Steve Bliss [sbliss] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+studxa.dat | Author: Massimo Maso [Sirio] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stug-1x2.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stug-1x3.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stug-1x4.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stug-1x5.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stug-1x6.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stug-1x8.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stug-2x1.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stug-2x2.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stug-3x1.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stug-3x3.dat | Author: Steve Bliss [sbliss] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stug10-2x2.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stug2-1x2.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stug2-1x4.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stug2-1x6.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stug2-2x2.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stug2-6x1.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stug3-1x2.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stug3-1x3.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stug3-1x4.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stug3-1x5.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stug3-1x7.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stug4-1x2.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stug4-1x3.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stug4-1x5.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stug4-1x7.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stug4-2x2.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stug4-3x3.dat | Author: Steffen [Steffen] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+stxjcyl9.dat | Author: Massimo Maso [Sirio] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+t04i0625.dat | Author: Paul Easter [pneaster] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+t04i1429.dat | Author: Willy Tschager [Holly-Wood] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+t04i2500.dat | Author: Paul Easter [pneaster] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+t04o0625.dat | Author: Paul Easter [pneaster] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+t04o1429.dat | Author: Paul Easter [pneaster] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+t04o6250.dat | Author: Paul Easter [pneaster] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+t04q5000.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+t04q7500.dat | Author: Max Martin Richter [MMR1988] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+t08q7500.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+t16q7500.dat | Author: Philippe Hurbain [Philo] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+toothb12.dat | Author: Mark Kennedy [mkennedy] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+toothr.dat | Author: Mark Kennedy [mkennedy] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+tri3a4.dat | Author: Magnus Forsberg [MagFors] | !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt

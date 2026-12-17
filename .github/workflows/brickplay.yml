@@ -1,0 +1,31 @@
+name: Deploy Brickplay
+on:
+  push:
+    branches: [deploy/brickplay]
+
+permissions:
+  contents: read
+
+concurrency: deploy-brickplay
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify public build
+        run: |
+          test -s site/index.html
+          test -s site/library.json
+          test -z "$(find site -name pages -o -name '*.pdf' -o \( -name '*.webp' ! -name finished.webp \))"
+      - uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          port: 21
+          local-dir: ./site/
+          server-dir: ./miguelsolorio/projects/brickplay/
+          timeout: 600000

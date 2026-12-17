@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#eff1f0" />
+    <link rel="icon" type="image/png" sizes="32x32" href="https://miguelsolorio.com/projects/brickplay/icon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="https://miguelsolorio.com/projects/brickplay/icon-180.png" />
+    <link rel="manifest" href="https://miguelsolorio.com/projects/brickplay/site.webmanifest" />
+    <title>Brickplay</title>
+    <meta name="description" content="Follow LEGO building instructions in 3D. Play one brick at a time, rotate the model and inspect how pieces fit together." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Brickplay — Interactive 3D building instructions" />
+    <meta property="og:description" content="Play one brick at a time, rotate the model and inspect how pieces fit together." />
+    <meta property="og:image" content="https://miguelsolorio.com/projects/brickplay/brickplay-social.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Brickplay’s orange play brick beside a green brick-built Defender with a loaded roof rack." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://miguelsolorio.com/projects/brickplay/brickplay-social.jpg" />
+    <script type="module" crossorigin src="https://miguelsolorio.com/projects/brickplay/assets/index-ChAZQHfU.js"></script>
+    <link rel="stylesheet" crossorigin href="https://miguelsolorio.com/projects/brickplay/assets/index-nGW3UrXi.css">
+  </head>
+  <body>
+    <header>
+      <button id="home" class="brand" title="Show the original finished model">
+        <img src="https://miguelsolorio.com/projects/brickplay/mark.svg" alt="" />Brickplay
+      </button>
+      <span class="divider"></span>
+      <h1>
+        <button id="library" title="Build library" popovertarget="buildPicker" disabled>
+          <img alt="" />
+          <span id="buildTitle"></span>
+          <span class="badge"></span>
+          <i data-i="ChevronDown"></i>
+        </button>
+      </h1>
+      <nav id="buildPicker" class="panel" popover aria-label="Build library">
+        <label id="buildSearch" hidden>
+          <i data-i="Search"></i>
+          <input
+            type="search"
+            placeholder="Search by name or set number"
+            aria-label="Search builds"
+            aria-controls="books"
+            autocomplete="off"
+          />
+        </label>
+        <div id="books"></div>
+        <p id="noBuilds" role="status" hidden>No matching builds</p>
+      </nav>
+      <div class="grow"></div>
+      <button id="back" class="pill" aria-keyshortcuts="V" hidden></button>
+      <span class="divider"></span>
+      <button id="help" title="Help and shortcuts"><i data-i="CircleHelp"></i></button>
+      <button id="fullscreen" title="Full screen (F)"><i data-i="Maximize"></i></button>
+    </header>
+    <div id="body">
+      <div id="workspace">
+        <main id="stage" aria-label="Interactive 3D model"></main>
+        <section id="inspectInfo" hidden>
+          <div class="eyebrow"><span class="dot"></span>Part inspection</div>
+          <h2 id="inspectName"></h2>
+          <div id="inspectDetail"></div>
+          <div id="inspectStep"></div>
+        </section>
+        <section id="info">
+          <div class="eyebrow"><span class="dot"></span><span id="status">Model preview</span></div>
+          <button id="chapter">
+            <span id="name">Expedition</span> <i data-i="ChevronDown"></i>
+          </button>
+          <div id="meta">2,335 pieces <b>·</b> 15 bags</div>
+        </section>
+        <div id="loading">
+          <img src="https://miguelsolorio.com/projects/brickplay/mark.svg" alt="" /><span>Preparing bricks…</span><progress></progress>
+        </div>
+        <div id="orientation"><div id="cube"></div></div>
+        <div class="toolbar panel">
+          <button id="zoomIn" title="Zoom in (+)"><i data-i="Plus"></i></button>
+          <button id="zoomOut" title="Zoom out (−)"><i data-i="Minus"></i></button>
+          <hr />
+          <button id="highlights" title="Compare highlight styles (H)" aria-keyshortcuts="H">
+            <i data-i="Highlighter"></i>
+          </button>
+          <button id="focus" title="Focus on placement (C)"><i data-i="Scan"></i></button>
+          <button id="reset" title="Reset view and follow build (R)"><i data-i="House"></i></button>
+        </div>
+        <div id="cameratag" hidden>
+          <button class="pill" id="follow" title="Resume automatic framing">
+            <i data-i="LockKeyhole"></i>View held<i data-i="X"></i>
+          </button>
+        </div>
+        <div id="hints">
+          <span><i data-i="Box"></i>Click a part to inspect</span
+          ><span><i data-i="Rotate3d"></i>Drag to rotate</span
+          ><span><i data-i="Hand"></i>Right-drag to pan</span
+          ><span><i data-i="Mouse"></i>Scroll to zoom</span>
+        </div>
+        <div id="parts" class="panel" hidden>
+          <button id="partstoggle"></button>
+          <div id="tray"></div>
+        </div>
+        <div id="note" role="status" hidden></div>
+        <div id="guide" class="panel" hidden>
+          <button id="guideClose" title="Close manual"><i data-i="X"></i></button>
+          <button id="expand" title="Expand diagram"><i data-i="Expand"></i></button>
+          <img id="diagram" alt="Original instruction diagram" />
+          <div class="caption"></div>
+        </div>
+      </div>
+      <footer class="panel" id="player">
+        <div class="playerrow">
+          <div class="left">
+            <button id="manual" class="pill" title="Original manual (M)" aria-keyshortcuts="M">
+              <i data-i="BookOpen"></i><span>Manual</span>
+            </button>
+            <button id="pages" title="Browse pages (G)"><i data-i="LayoutGrid"></i></button>
+            <button id="pagebutton" title="Jump to page">
+              <span>Page <strong id="page">12</strong> <em>/ 306</em></span
+              ><i data-i="ChevronDown"></i>
+            </button>
+            <span class="divider"></span><span id="pagetitle">High-lift jack</span>
+          </div>
+          <div id="transport">
+            <button id="prev" title="Previous page (Shift + ←)"><i data-i="SkipBack"></i></button>
+            <button id="rew" title="Previous brick (←)"><i data-i="ChevronLeft"></i></button>
+            <button id="play" title="Play from page 12 (Space)"><i data-i="Play"></i></button>
+            <button id="stop" title="Stop and return to the first page">
+              <i data-i="Square"></i>
+            </button>
+            <button id="fwd" title="Next brick (→)"><i data-i="ChevronRight"></i></button>
+            <button id="next" title="Next page (Shift + →)"><i data-i="SkipForward"></i></button>
+          </div>
+          <div class="right">
+            <button id="replay" title="Replay this page (P)"><i data-i="RotateCcw"></i></button>
+            <button id="speed" title="Playback speed">
+              <span id="rate">1×</span><i data-i="ChevronDown"></i>
+            </button>
+            <span class="divider"></span>
+            <button id="settings" title="Playback settings"><i data-i="Settings2"></i></button>
+          </div>
+        </div>
+        <div id="rail">
+          <div id="track">
+            <div id="fill"></div>
+            <div id="marks"></div>
+          </div>
+          <input
+            id="timeline"
+            aria-label="Build timeline"
+            type="range"
+            min="12"
+            max="307"
+            value="12"
+            step="any"
+          />
+          <div id="hover" class="panel" hidden></div>
+        </div>
+        <div id="fine" hidden>
+          <span id="step"></span
+          ><input type="range" step="any" aria-label="Scrub this page" id="local" /><span
+            id="brick"
+          ></span>
+        </div>
+      </footer>
+      <section id="inspector" aria-label="Temporary part inspection" hidden>
+        <div id="inspectNav">
+          <button id="inspectPrev" title="Previous part (←)"><i data-i="ChevronLeft"></i></button>
+          <strong id="inspectCount" aria-live="polite"></strong>
+          <button id="inspectNext" title="Next part (→)"><i data-i="ChevronRight"></i></button>
+        </div>
+        <div id="spreadControls">
+          <button id="assemble" title="Bring the parts together">Assembled</button>
+          <input
+            id="spread"
+            aria-label="Part separation"
+            type="range"
+            min="0"
+            max="100"
+            value="88"
+          />
+          <button id="explode" title="Spread the parts apart">Exploded</button>
+        </div>
+        <button id="solo" class="pill" aria-pressed="false">Isolate part</button>
+        <button class="primary" id="leaveInspect" title="Return to build (Esc)">
+          <i data-i="ArrowLeft"></i>Return to build
+        </button>
+      </section>
+    </div>
+    <div id="menu" class="panel" hidden></div>
+    <dialog id="modal">
+      <div id="modalhead">
+        <h2></h2>
+        <button id="close" title="Close"><i data-i="X"></i></button>
+      </div>
+      <div id="content"></div>
+    </dialog>
+  </body>
+</html>

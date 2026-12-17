@@ -1,0 +1,1271 @@
+Land Rover Classic Defender 90 (10317-1)
+Model by Florent Faramond [Makou] for the LDraw community
+https://forums.ldraw.org/t/icons-2023/5186/2
+https://forums.ldraw.org/uploads/short-url/giE2hG0hlDCYgVFq7zAa8gPZILu.mpd
+Creative Commons Attribution 2.0
+https://creativecommons.org/licenses/by/2.0/
+
+Embedded part contributors
+
+10317-1 - 77844.dat — Gerald Lasser [GeraldLasser]
+10317-1 - 70495.dat — Gerald Lasser [GeraldLasser]
+10317-1 - 6422772fc01.dat — Florent Faramond [Makou]
+10317-1 - 6422772ic01.dat — Florent Faramond [Makou]
+10317-1 - 3069bpt10.dat — Florent Faramond [Makou]
+10317-1 - 64872.dat — Philippe Hurbain [Philo]
+10317-1 - 3166.dat — Gerald Lasser [GeraldLasser]
+10317-1 - 6422772dc01.dat — Florent Faramond [Makou]
+10317-1 - 6422772ec01.dat — Florent Faramond [Makou]
+10317-1 - 42195.dat — Philippe Hurbain [Philo]
+10317-1 - 1126pt0.dat — Florent Faramond [Makou]
+10317-1 - 67811.dat — Gerald Lasser [GeraldLasser]
+10317-1 - 6422772c.dat — Florent Faramond [Makou]
+10317-1 - 6190a.dat — Max Martin Richter [MMR1988]
+10317-1 - 6422772j.dat — Florent Faramond [Makou]
+10317-1 - 3233.dat — [PTadmin]
+10317-1 - 3262.dat — Magnus Forsberg [MagFors]
+10317-1 - 6422772b.dat — Florent Faramond [Makou]
+10317-1 - 64567a.dat — Steve Bliss [sbliss]
+s/10317-1 - 70495s01.dat — Gerald Lasser [GeraldLasser]
+10317-1 - logo-landrover-icon-1.dat — Florent Faramond [Makou]
+s/10317-1 - 3166s01.dat — Gerald Lasser [GeraldLasser]
+s/10317-1 - 67811s01.dat — Gerald Lasser [GeraldLasser]
+s/10317-1 - 3262s01.dat — Magnus Forsberg [MagFors]
+s/10317-1 - 64567s01.dat — Magnus Forsberg [MagFors]
+48/10317-1 - tm04i1000.dat — Gerald Lasser [GeraldLasser]
+48/10317-1 - tm04o1000.dat — Gerald Lasser [GeraldLasser]
+s/10317-1 - 3262s02.dat — Magnus Forsberg [MagFors]
+s/10317-1 - 64567s02.dat — Magnus Forsberg [MagFors]
+
+LDraw.org Parts Library
+https://library.ldraw.org/library/updates/complete.zip
+Creative Commons Attribution 4.0
+https://creativecommons.org/licenses/by/4.0/
+Where both licenses are listed, contributions made before March 5, 2023 are under CC BY 2.0 and later contributions are under CC BY 4.0.
+
+ldraw/p/1-16chrd.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/1-16cyli.dat — Marc Klein [marckl] — CC BY 4.0
+ldraw/p/1-16cylo.dat — Max Martin Richter [MMR1988] — CC BY 4.0
+ldraw/p/1-16cyls2.dat — Gerald Lasser [GeraldLasser] — CC BY 4.0
+ldraw/p/1-16edge.dat — Marc Klein [marckl] — CC BY 4.0
+ldraw/p/1-16ndis.dat — Niels Karsdorp [nielsk] — CC BY 4.0
+ldraw/p/1-16rin4.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/1-16ring4.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/1-16tang.dat — Gerald Lasser [GeraldLasser] — CC BY 4.0
+ldraw/p/1-16tndis.dat — Massimo Maso [Sirio] — CC BY 4.0
+ldraw/p/1-4chrd.dat — Max Martin Richter [MMR1988] — CC BY 4.0
+ldraw/p/1-4con0.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/1-4con1.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/1-4con10.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/1-4con3.dat — Steve Bliss [sbliss] — CC BY 4.0
+ldraw/p/1-4con7.dat — Franklin W. Cain [fwcain] — CC BY 4.0
+ldraw/p/1-4con8.dat — Franklin W. Cain [fwcain] — CC BY 4.0
+ldraw/p/1-4cylc.dat — Mark Kennedy [mkennedy] — CC BY 4.0
+ldraw/p/1-4cyli.dat — James Jessiman — CC BY 4.0
+ldraw/p/1-4cylo.dat — Max Martin Richter [MMR1988] — CC BY 4.0
+ldraw/p/1-4cyls.dat — James Jessiman — CC BY 4.0
+ldraw/p/1-4cyls2.dat — Chris Dee [cwdee] — CC BY 4.0
+ldraw/p/1-4disc.dat — James Jessiman — CC BY 4.0
+ldraw/p/1-4edge.dat — James Jessiman — CC BY 4.0
+ldraw/p/1-4ndis.dat — James Jessiman — CC BY 4.0
+ldraw/p/1-4ring1.dat — Chris Dee [cwdee] — CC BY 4.0
+ldraw/p/1-4ring10.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/1-4ring12.dat — Franklin W. Cain [fwcain] — CC BY 4.0
+ldraw/p/1-4ring2.dat — Franklin W. Cain [fwcain] — CC BY 4.0
+ldraw/p/1-4ring24.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/1-4ring3.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/1-4ring4.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/1-4ring5.dat — Franklin W. Cain [fwcain] — CC BY 4.0
+ldraw/p/1-4ring7.dat — Franklin W. Cain [fwcain] — CC BY 4.0
+ldraw/p/1-4ring8.dat — Franklin W. Cain [fwcain] — CC BY 4.0
+ldraw/p/1-4stud4.dat — Massimo Maso [Sirio] — CC BY 4.0
+ldraw/p/1-4tang.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/1-8chrd.dat — Orion Pobursky [OrionP] — CC BY 4.0
+ldraw/p/1-8cyli.dat — James Jessiman — CC BY 4.0
+ldraw/p/1-8cylo.dat — Tim Gould [timgould] — CC BY 4.0
+ldraw/p/1-8cyls.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/1-8cyls2.dat — Paul Easter [pneaster] — CC BY 4.0
+ldraw/p/1-8edge.dat — James Jessiman — CC BY 4.0
+ldraw/p/1-8ering.dat — Gerald Lasser [GeraldLasser] — CC BY 4.0
+ldraw/p/1-8ndis.dat — James Jessiman — CC BY 4.0
+ldraw/p/1-8ring1.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/1-8ring12.dat — Mikkel Bech Jensen [gaia] — CC BY 4.0
+ldraw/p/1-8ring13.dat — Evert-Jan Boer [ejboer] — CC BY 4.0
+ldraw/p/1-8ring18.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/1-8ring19.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/1-8ring3.dat — Paul Easter [pneaster] — CC BY 4.0
+ldraw/p/1-8ring35.dat — Evert-Jan Boer [ejboer] — CC BY 4.0
+ldraw/p/1-8ring4.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/1-8ring8.dat — Paul Easter [pneaster] — CC BY 4.0
+ldraw/p/1-8ring9.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/1-8sphe.dat — James Jessiman — CC BY 4.0
+ldraw/p/1-8stud4.dat — Massimo Maso [Sirio] — CC BY 4.0
+ldraw/p/1-8tang.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/1-8tndis.dat — Massimo Maso [Sirio] — CC BY 4.0
+ldraw/p/2-4chrd.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/2-4con0.dat — Michael Heidemann [mikeheide] — CC BY 4.0
+ldraw/p/2-4con1.dat — Mark Kennedy [mkennedy] — CC BY 4.0
+ldraw/p/2-4con4.dat — Mark Kennedy [mkennedy] — CC BY 4.0
+ldraw/p/2-4cylc.dat — Alex Taylor [anathema] — CC BY 4.0
+ldraw/p/2-4cyli.dat — James Jessiman — CC BY 4.0
+ldraw/p/2-4cylo.dat — Max Martin Richter [MMR1988] — CC BY 4.0
+ldraw/p/2-4cyls.dat — James Jessiman — CC BY 4.0
+ldraw/p/2-4disc.dat — James Jessiman — CC BY 4.0
+ldraw/p/2-4edge.dat — James Jessiman — CC BY 4.0
+ldraw/p/2-4ndis.dat — James Jessiman — CC BY 4.0
+ldraw/p/2-4ring1.dat — Chris Dee [cwdee] — CC BY 4.0
+ldraw/p/2-4ring18.dat — Michael Heidemann [mikeheide] — CC BY 4.0
+ldraw/p/2-4ring19.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/2-4ring2.dat — Chris Dee [cwdee] — CC BY 4.0
+ldraw/p/2-4ring24.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/2-4ring3.dat — James Jessiman — CC BY 4.0
+ldraw/p/2-4ring4.dat — Paul Easter [pneaster] — CC BY 4.0
+ldraw/p/2-4ring5.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/2-4ring6.dat — Niels Karsdorp [nielsk] — CC BY 4.0
+ldraw/p/2-4ring8.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/2-4ring9.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/2-4stud4.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/2-4stud4t45.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/2-8sphe.dat — James Jessiman — CC BY 4.0
+ldraw/p/3-16chrd.dat — Niels Karsdorp [nielsk] — CC BY 4.0
+ldraw/p/3-16con19.dat — Rene Rechthaler [Blechtaler] — CC BY 4.0
+ldraw/p/3-16con3.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/3-16cyli.dat — Mark Kennedy [mkennedy] — CC BY 4.0
+ldraw/p/3-16cylo.dat — J.C. Tchang [tchang] — CC BY 4.0
+ldraw/p/3-16cyls.dat — Niels Karsdorp [nielsk] — CC BY 4.0
+ldraw/p/3-16cys2.dat — Donald Sutter [technog] — CC BY 4.0
+ldraw/p/3-16edge.dat — Donald Sutter [technog] — CC BY 4.0
+ldraw/p/3-16ering.dat — Gerald Lasser [GeraldLasser] — CC BY 4.0
+ldraw/p/3-16ndis.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/3-16ring12.dat — Alex Taylor [anathema] — CC BY 4.0
+ldraw/p/3-16ring2.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/3-16ring3.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/3-16ring4.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/3-16ring8.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/3-16stud4.dat — Massimo Maso [Sirio] — CC BY 4.0
+ldraw/p/3-16tang.dat — Massimo Maso [Sirio] — CC BY 4.0
+ldraw/p/3-16tndis.dat — Massimo Maso [Sirio] — CC BY 4.0
+ldraw/p/3-4chrd.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/3-4cylc.dat — J.C. Tchang [tchang] — CC BY 4.0
+ldraw/p/3-4cyli.dat — James Jessiman — CC BY 4.0
+ldraw/p/3-4cylo.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/3-4disc.dat — James Jessiman — CC BY 4.0
+ldraw/p/3-4edge.dat — James Jessiman — CC BY 4.0
+ldraw/p/3-4ndis.dat — James Jessiman — CC BY 4.0
+ldraw/p/3-4ring1.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/3-4ring2.dat — Mark Kennedy [mkennedy] — CC BY 4.0
+ldraw/p/3-4ring3.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/3-4ring4.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/3-8cyli.dat — James Jessiman — CC BY 4.0
+ldraw/p/3-8cylo.dat — J.C. Tchang [tchang] — CC BY 4.0
+ldraw/p/3-8edge.dat — James Jessiman — CC BY 4.0
+ldraw/p/3-8ring12.dat — Niels Karsdorp [nielsk] — CC BY 4.0
+ldraw/p/3-8ring2.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/4-4con0.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/4-4con1.dat — Steve Bliss [sbliss] — CC BY 4.0
+ldraw/p/4-4con10.dat — Niels Karsdorp [nielsk] — CC BY 4.0
+ldraw/p/4-4con12.dat — Orion Pobursky [OrionP] — CC BY 4.0
+ldraw/p/4-4con13.dat — Michael Heidemann [mikeheide] — CC BY 4.0
+ldraw/p/4-4con14.dat — Niels Karsdorp [nielsk] — CC BY 4.0
+ldraw/p/4-4con15.dat — Michael Heidemann [mikeheide] — CC BY 4.0
+ldraw/p/4-4con18.dat — Niels Karsdorp [nielsk] — CC BY 4.0
+ldraw/p/4-4con2.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/4-4con22.dat — Michael Heidemann [mikeheide] — CC BY 4.0
+ldraw/p/4-4con29.dat — Michael Heidemann [mikeheide] — CC BY 4.0
+ldraw/p/4-4con3.dat — Niels Karsdorp [nielsk] — CC BY 4.0
+ldraw/p/4-4con4.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/4-4con5.dat — Niels Karsdorp [nielsk] — CC BY 4.0
+ldraw/p/4-4con6.dat — Niels Karsdorp [nielsk] — CC BY 4.0
+ldraw/p/4-4con7.dat — Niels Karsdorp [nielsk] — CC BY 4.0
+ldraw/p/4-4con8.dat — Steve Bliss [sbliss] — CC BY 4.0
+ldraw/p/4-4cyl1sph2.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/4-4cylc.dat — Alex Taylor [anathema] — CC BY 4.0
+ldraw/p/4-4cyli.dat — James Jessiman — CC BY 4.0
+ldraw/p/4-4cylo.dat — Mark Kennedy [mkennedy] — CC BY 4.0
+ldraw/p/4-4cyls.dat — Donald Sutter [technog] — CC BY 4.0
+ldraw/p/4-4cylse.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/4-4disc.dat — James Jessiman — CC BY 4.0
+ldraw/p/4-4edge.dat — James Jessiman — CC BY 4.0
+ldraw/p/4-4ering.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/4-4ndis.dat — James Jessiman — CC BY 4.0
+ldraw/p/4-4rin29.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/4-4ring1.dat — James Jessiman — CC BY 4.0
+ldraw/p/4-4ring10.dat — Paul Easter [pneaster] — CC BY 4.0
+ldraw/p/4-4ring11.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/4-4ring12.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/4-4ring14.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/4-4ring19.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/4-4ring2.dat — James Jessiman — CC BY 4.0
+ldraw/p/4-4ring20.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/4-4ring24.dat — Niels Karsdorp [nielsk] — CC BY 4.0
+ldraw/p/4-4ring3.dat — James Jessiman — CC BY 4.0
+ldraw/p/4-4ring4.dat — James Jessiman — CC BY 4.0
+ldraw/p/4-4ring5.dat — Mark Kennedy [mkennedy] — CC BY 4.0
+ldraw/p/4-4ring6.dat — Mark Kennedy [mkennedy] — CC BY 4.0
+ldraw/p/4-4ring7.dat — James Jessiman — CC BY 4.0
+ldraw/p/4-4ring8.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/4-4ring9.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/4-8sphe.dat — James Jessiman — CC BY 4.0
+ldraw/p/48/1-12chrd.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/48/1-12cyli.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/48/1-12cylo.dat — Max Martin Richter [MMR1988] — CC BY 4.0
+ldraw/p/48/1-12edge.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/48/1-16chrd.dat — Michael Heidemann [mikeheide] — CC BY 4.0
+ldraw/p/48/1-16cyli.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/48/1-16cylo.dat — Max Martin Richter [MMR1988] — CC BY 4.0
+ldraw/p/48/1-16edge.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/48/1-24chrd.dat — Alex Taylor [anathema] — CC BY 4.0
+ldraw/p/48/1-24cyli.dat — Niels Karsdorp [nielsk] — CC BY 4.0
+ldraw/p/48/1-24cylo.dat — Max Martin Richter [MMR1988] — CC BY 4.0
+ldraw/p/48/1-24edge.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/48/1-4chrd.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/48/1-4con1.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/48/1-4con14.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/48/1-4con23.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/48/1-4cyli.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/48/1-4cylo.dat — Max Martin Richter [MMR1988] — CC BY 4.0
+ldraw/p/48/1-4edge.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/48/1-4ndis.dat — Franklin W. Cain [fwcain] — CC BY 4.0
+ldraw/p/48/1-6cyli.dat — Mark Kennedy [mkennedy] — CC BY 4.0
+ldraw/p/48/1-6edge.dat — Mark Kennedy [mkennedy] — CC BY 4.0
+ldraw/p/48/1-8chrd.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/48/1-8cyli.dat — Steve Bliss [sbliss] — CC BY 4.0
+ldraw/p/48/1-8cylo.dat — Max Martin Richter [MMR1988] — CC BY 4.0
+ldraw/p/48/1-8edge.dat — [PTadmin] — CC BY 4.0
+ldraw/p/48/1-8tndis.dat — Massimo Maso [Sirio] — CC BY 4.0
+ldraw/p/48/4-4con2.dat — Niels Karsdorp [nielsk] — CC BY 4.0
+ldraw/p/48/4-4con24.dat — Mark Kennedy [mkennedy] — CC BY 4.0
+ldraw/p/48/4-4con3.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/48/4-4con30.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/48/4-4con41.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/48/4-4cyli.dat — Paul Easter [pneaster] — CC BY 4.0
+ldraw/p/48/4-4edge.dat — Paul Easter [pneaster] — CC BY 4.0
+ldraw/p/48/4-4ring10.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/48/4-4ring12.dat — Mark Kennedy [mkennedy] — CC BY 4.0
+ldraw/p/48/4-4ring2.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/48/4-4ring21.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/48/4-4ring22.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/48/4-4ring4.dat — Mark Kennedy [mkennedy] — CC BY 4.0
+ldraw/p/48/4-4ring7.dat — Mark Kennedy [mkennedy] — CC BY 4.0
+ldraw/p/48/5-24cyli.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/48/5-24cylo.dat — Max Martin Richter [MMR1988] — CC BY 4.0
+ldraw/p/48/5-24edge.dat — Paul Easter [pneaster] — CC BY 4.0
+ldraw/p/48/5-48cyli.dat — Alex Taylor [anathema] — CC BY 4.0
+ldraw/p/48/5-48cylo.dat — Max Martin Richter [MMR1988] — CC BY 4.0
+ldraw/p/48/5-48edge.dat — Alex Taylor [anathema] — CC BY 4.0
+ldraw/p/5-16chrd.dat — Niels Karsdorp [nielsk] — CC BY 4.0
+ldraw/p/5-16cyli.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/5-16cylo.dat — Max Martin Richter [MMR1988] — CC BY 4.0
+ldraw/p/5-16edge.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/5-8cyli.dat — Mark Kennedy [mkennedy] — CC BY 4.0
+ldraw/p/5-8cylo.dat — J.C. Tchang [tchang] — CC BY 4.0
+ldraw/p/5-8edge.dat — Mark Kennedy [mkennedy] — CC BY 4.0
+ldraw/p/7-16cyli.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/7-16disc.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/7-16edge.dat — Orion Pobursky [OrionP] — CC BY 4.0
+ldraw/p/7-16ndis.dat — Alex Taylor [anathema] — CC BY 4.0
+ldraw/p/7-8edge.dat — Mark Kennedy [mkennedy] — CC BY 4.0
+ldraw/p/8-8sphe.dat — James Jessiman — CC BY 4.0
+ldraw/p/8/1-4cyli.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/8/1-4cylo.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/8/1-4cyls.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/8/1-4edge.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/8/1-4ndis.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/8/2-4chrd.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/8/2-4cyli.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/8/2-4cylo.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/8/2-4edge.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/8/2-4ndis.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/8/3-8chrd.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/8/3-8cyli.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/8/3-8cylo.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/8/3-8edge.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/8/3-8ndis.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/8/3-8tang.dat — Vincent Messenet [Cheenzo] — CC BY 4.0
+ldraw/p/9-16edge.dat — Orion Pobursky [OrionP] — CC BY 4.0
+ldraw/p/axl2ho10.dat — Michael Heidemann [mikeheide] — CC BY 4.0
+ldraw/p/axl2hol2.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/axl2hol3.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/axl2hol8.dat — Michael Heidemann [mikeheide] — CC BY 4.0
+ldraw/p/axl2hol9.dat — Michael Heidemann [mikeheide] — CC BY 4.0
+ldraw/p/axl2hole.dat — Steve Bliss [sbliss] — CC BY 4.0
+ldraw/p/axl3ho10.dat — Santeri Piippo [arezey] — CC BY 4.0
+ldraw/p/axl3hol2.dat — Santeri Piippo [arezey] — CC BY 4.0
+ldraw/p/axl3hol3.dat — Santeri Piippo [arezey] — CC BY 4.0
+ldraw/p/axl3hol8.dat — Santeri Piippo [arezey] — CC BY 4.0
+ldraw/p/axl3hol9.dat — Santeri Piippo [arezey] — CC BY 4.0
+ldraw/p/axl3hole.dat — J.C. Tchang [tchang] — CC BY 4.0
+ldraw/p/axl5end.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/axl5ho10.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/axl5hol8.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/axl5hol9.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/axleend2.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/axleend20.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/axleho10.dat — Steve Bliss [sbliss] — CC BY 4.0
+ldraw/p/axleho12.dat — Rene Rechthaler [Blechtaler] — CC BY 4.0
+ldraw/p/axlehol2.dat — James Jessiman — CC BY 4.0
+ldraw/p/axlehol3.dat — James Jessiman — CC BY 4.0
+ldraw/p/axlehol4.dat — James Jessiman — CC BY 4.0
+ldraw/p/axlehol5.dat — James Jessiman — CC BY 4.0
+ldraw/p/axlehol6.dat — Steve Bliss [sbliss] — CC BY 4.0
+ldraw/p/axlehol8.dat — Steve Bliss [sbliss] — CC BY 4.0
+ldraw/p/axlehol9.dat — Steve Bliss [sbliss] — CC BY 4.0
+ldraw/p/axlehole.dat — James Jessiman — CC BY 4.0
+ldraw/p/beamhol2.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/beamhole.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/box.dat — James Jessiman — CC BY 4.0
+ldraw/p/box0.dat — Santeri Piippo [arezey] — CC BY 4.0
+ldraw/p/box2-11.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/box2-5.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/box2-7.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/box2-9.dat — Mark Kennedy [mkennedy] — CC BY 4.0
+ldraw/p/box2-9p.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/box3-3.dat — Mark Kennedy [mkennedy] — CC BY 4.0
+ldraw/p/box3-7a.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/box3u10p.dat — Owen Burgoyne [C3POwen] — CC BY 4.0
+ldraw/p/box3u2p.dat — Niels Karsdorp [nielsk] — CC BY 4.0
+ldraw/p/box3u4a.dat — Niels Karsdorp [nielsk] — CC BY 4.0
+ldraw/p/box3u4p.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/box3u5p.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/box3u6.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/box3u6a.dat — Massimo Maso [Sirio] — CC BY 4.0
+ldraw/p/box3u7a.dat — Chris Dee [cwdee] — CC BY 4.0
+ldraw/p/box3u8p.dat — James Jessiman — CC BY 4.0
+ldraw/p/box4-1.dat — Tore Eriksson [Tore_Eriksson] — CC BY 4.0
+ldraw/p/box4-2p.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/box4-4a.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/box4-7a.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/box4.dat — James Jessiman — CC BY 4.0
+ldraw/p/box4o4a.dat — Donald Sutter [technog] — CC BY 4.0
+ldraw/p/box4o8a.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/box4t.dat — Tore Eriksson [Tore_Eriksson] — CC BY 4.0
+ldraw/p/box5-1.dat — J.C. Tchang [tchang] — CC BY 4.0
+ldraw/p/box5-4a.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/box5.dat — James Jessiman — CC BY 4.0
+ldraw/p/boxjcyl4.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/bump5000.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/bush.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/bush0.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/bush0a.dat — Gerald Lasser [GeraldLasser] — CC BY 4.0
+ldraw/p/bush1.dat — Mark Kennedy [mkennedy] — CC BY 4.0
+ldraw/p/clip13.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/clip15.dat — Gerald Lasser [GeraldLasser] — CC BY 4.0
+ldraw/p/clip5.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/clip6.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/clip7.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/confric11.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/confric3.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/confric4.dat — Owen Burgoyne [C3POwen] — CC BY 4.0
+ldraw/p/confricrib1.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/confricrib2.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/confricrib3.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/confricrib4.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/connect.dat — James Jessiman — CC BY 4.0
+ldraw/p/connect2.dat — James Jessiman — CC BY 4.0
+ldraw/p/connect7.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/connect8.dat — Owen Burgoyne [C3POwen] — CC BY 4.0
+ldraw/p/connectcollar2.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/connectcollar3.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/connectcollar4.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/connectcollar5.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/connectslit1.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/connectslit2.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/connhol3.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/connhole.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/cylj4x10.dat — Max Martin Richter [MMR1988] — CC BY 4.0
+ldraw/p/cylj4x8.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/empty.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/filstud2.dat — Vincent Messenet [Cheenzo] — CC BY 4.0
+ldraw/p/fric.dat — Owen Burgoyne [C3POwen] — CC BY 4.0
+ldraw/p/joint8ball.dat — Tim Gould [timgould] — CC BY 4.0
+ldraw/p/npeghol18.dat — Massimo Maso [Sirio] — CC BY 4.0
+ldraw/p/npeghol2.dat — Orion Pobursky [OrionP] — CC BY 4.0
+ldraw/p/npeghol3.dat — Max Murtazin [SwampKryakwa] — CC BY 4.0
+ldraw/p/npeghol3a.dat — Max Murtazin [SwampKryakwa] — CC BY 4.0
+ldraw/p/npeghol4.dat — Max Murtazin [SwampKryakwa] — CC BY 4.0
+ldraw/p/npeghol4a.dat — Max Murtazin [SwampKryakwa] — CC BY 4.0
+ldraw/p/npeghol5.dat — Max Murtazin [SwampKryakwa] — CC BY 4.0
+ldraw/p/npeghol6c.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/npeghol7.dat — Max Murtazin [SwampKryakwa] — CC BY 4.0
+ldraw/p/npeghol7a.dat — Max Murtazin [SwampKryakwa] — CC BY 4.0
+ldraw/p/npeghole.dat — Max Murtazin [SwampKryakwa] — CC BY 4.0
+ldraw/p/peghole.dat — James Jessiman — CC BY 4.0
+ldraw/p/peghole2.dat — Steve Bliss [sbliss] — CC BY 4.0
+ldraw/p/peghole3.dat — Steve Bliss [sbliss] — CC BY 4.0
+ldraw/p/peghole4.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/phandle1.dat — Gerald Lasser [GeraldLasser] — CC BY 4.0
+ldraw/p/r04o1000.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/r04o1500.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/r04o3000.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/r08q1000.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/rect.dat — James Jessiman — CC BY 4.0
+ldraw/p/rect1.dat — Chris Dee [cwdee] — CC BY 4.0
+ldraw/p/rect2a.dat — Chris Dee [cwdee] — CC BY 4.0
+ldraw/p/rect2p.dat — Donald Sutter [technog] — CC BY 4.0
+ldraw/p/rect3.dat — Mark Kennedy [mkennedy] — CC BY 4.0
+ldraw/p/recte3.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/recte4.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/ribt45.dat — Mark Kennedy [mkennedy] — CC BY 4.0
+ldraw/p/ridge.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/ridgea.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/ridges.dat — Vincent Messenet [Cheenzo] — CC BY 4.0
+ldraw/p/stud.dat — James Jessiman — CC BY 4.0
+ldraw/p/stud10.dat — Orion Pobursky [OrionP] — CC BY 4.0
+ldraw/p/stud15.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/stud2.dat — James Jessiman — CC BY 4.0
+ldraw/p/stud2a.dat — James Jessiman — CC BY 4.0
+ldraw/p/stud2s.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/stud2s2.dat — Owen Burgoyne [C3POwen] — CC BY 4.0
+ldraw/p/stud2s2e.dat — Owen Burgoyne [C3POwen] — CC BY 4.0
+ldraw/p/stud3.dat — James Jessiman — CC BY 4.0
+ldraw/p/stud3a.dat — James Jessiman — CC BY 4.0
+ldraw/p/stud4.dat — James Jessiman — CC BY 4.0
+ldraw/p/stud4a.dat — James Jessiman — CC BY 4.0
+ldraw/p/stud4o.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/stud4od.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/stud4s.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/stud6a.dat — Steve Bliss [sbliss] — CC BY 4.0
+ldraw/p/studa.dat — Niels Karsdorp [nielsk] — CC BY 4.0
+ldraw/p/stug-1x2.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/stug-1x3.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/stug-1x4.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/stug-1x5.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/stug-1x6.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/stug-1x7.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/stug-1x8.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/stug-2x1.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/stug-2x2.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/stug-3x1.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/stug-3x3.dat — Steve Bliss [sbliss] — CC BY 4.0
+ldraw/p/stug-4x1.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/stug-4x4.dat — Tore Eriksson [Tore_Eriksson] — CC BY 4.0
+ldraw/p/stug-6x6.dat — Tore Eriksson [Tore_Eriksson] — CC BY 4.0
+ldraw/p/stug-8x8.dat — Tore Eriksson [Tore_Eriksson] — CC BY 4.0
+ldraw/p/stug10-2x2.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/p/stug2-12x1.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/stug2-1x2.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/stug2-1x3.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/stug2-1x4.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/stug2-2x1.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/stug2-2x2.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/stug2-3x1.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/stug3-1x2.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/stug3-1x3.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/stug3-1x4.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/stug3-1x5.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/stug3-1x7.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/stug4-1x2.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/stug4-1x4.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/stug4-1x5.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/stug4-1x6.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/stug4-1x7.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/stug4-2x2.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/stug4-3x3.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/stug4-4x4.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/stug4-5x5.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/stug4-6x6.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/stug4-7x7.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/p/t01i2000.dat — Max Martin Richter [MMR1988] — CC BY 4.0
+ldraw/p/t04i2500.dat — Paul Easter [pneaster] — CC BY 4.0
+ldraw/p/t04o1905.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/t08q7500.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/t16q7500.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/p/tooth16.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/tooth24.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/tooth8a.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/p/toothb12.dat — Mark Kennedy [mkennedy] — CC BY 4.0
+ldraw/p/tri3a1.dat — Mark Kennedy [mkennedy] — CC BY 4.0
+ldraw/p/tri3a4.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/10314.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/10928.dat — Daniele Benedettelli [benedettelli] — CC BY 2.0 and 4.0
+ldraw/parts/11090.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/11153.dat — Rolf Osterthun [Rolf] — CC BY 4.0
+ldraw/parts/11211.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/11212.dat — Rolf Osterthun [Rolf] — CC BY 4.0
+ldraw/parts/11214.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/11253.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/11458.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/11477.dat — Owen Burgoyne [C3POwen] — CC BY 4.0
+ldraw/parts/11478.dat — Max Martin Richter [MMR1988] — CC BY 4.0
+ldraw/parts/11610.dat — Owen Burgoyne [C3POwen] — CC BY 4.0
+ldraw/parts/13547.dat — Owen Burgoyne [C3POwen] — CC BY 4.0
+ldraw/parts/14719.dat — Max Martin Richter [MMR1988] — CC BY 4.0
+ldraw/parts/15068.dat — Owen Burgoyne [C3POwen] — CC BY 4.0
+ldraw/parts/15207.dat — Gerald Lasser [GeraldLasser] — CC BY 4.0
+ldraw/parts/15460.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/15462.dat — Max Martin Richter [MMR1988] — CC BY 4.0
+ldraw/parts/15573.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/15712.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/18575.dat — Merlijn Wissink [legolijntje] — CC BY 2.0 and 4.0
+ldraw/parts/18654.dat — Owen Burgoyne [C3POwen] — CC BY 4.0
+ldraw/parts/18674.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/18677.dat — Owen Burgoyne [C3POwen] — CC BY 4.0
+ldraw/parts/20482.dat — Gerald Lasser [GeraldLasser] — CC BY 4.0
+ldraw/parts/22385.dat — Owen Burgoyne [C3POwen] — CC BY 4.0
+ldraw/parts/22484.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/22961.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/23443.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/2412b.dat — Guy Vivan [guyvivan] — CC BY 2.0 and 4.0
+ldraw/parts/2420.dat — James Jessiman — CC BY 4.0
+ldraw/parts/24201.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/24246.dat — Owen Burgoyne [C3POwen] — CC BY 4.0
+ldraw/parts/2429.dat — James Jessiman — CC BY 4.0
+ldraw/parts/2430.dat — James Jessiman — CC BY 4.0
+ldraw/parts/24307.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/2431.dat — Santeri Piippo [arezey] — CC BY 4.0
+ldraw/parts/24316.dat — Owen Burgoyne [C3POwen] — CC BY 4.0
+ldraw/parts/2432.dat — James Jessiman — CC BY 4.0
+ldraw/parts/2445.dat — James Jessiman — CC BY 4.0
+ldraw/parts/2450.dat — James Jessiman — CC BY 4.0
+ldraw/parts/2456.dat — James Jessiman — CC BY 4.0
+ldraw/parts/2476a.dat — James Jessiman — CC BY 4.0
+ldraw/parts/26047.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/2654a.dat — Evert-Jan Boer [ejboer] — CC BY 4.0
+ldraw/parts/26601.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/26603.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/2736.dat — James Jessiman — CC BY 4.0
+ldraw/parts/2739a.dat — James Jessiman — CC BY 4.0
+ldraw/parts/28192.dat — Owen Burgoyne [C3POwen] — CC BY 4.0
+ldraw/parts/30000.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3001.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3003.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3004.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3005.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3006.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3009.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3010.dat — James Jessiman — CC BY 4.0
+ldraw/parts/30136.dat — Steve Bliss [sbliss] — CC BY 4.0
+ldraw/parts/3020.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3021.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3022.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3023.dat — Orion Pobursky [OrionP] — CC BY 4.0
+ldraw/parts/3023b.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3024.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3028.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3031.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3032.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3034.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3035.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3036.dat — James Jessiman — CC BY 4.0
+ldraw/parts/30363.dat — John Van Zwieten [jvan] — CC BY 2.0 and 4.0
+ldraw/parts/3039.dat — James Jessiman — CC BY 4.0
+ldraw/parts/30395.dat — Michael Heidemann [mikeheide] — CC BY 4.0
+ldraw/parts/30414.dat — R. M. Rodinsky [dublar] — CC BY 2.0 and 4.0
+ldraw/parts/3062b.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3068b.dat — Takeshi Takahashi [RainbowDolphin] — CC BY 4.0
+ldraw/parts/3069b.dat — Santeri Piippo [arezey] — CC BY 4.0
+ldraw/parts/3070b.dat — Chris Dee [cwdee] — CC BY 4.0
+ldraw/parts/32000.dat — James Jessiman — CC BY 4.0
+ldraw/parts/32009.dat — Steve Bliss [sbliss] — CC BY 4.0
+ldraw/parts/32012.dat — Guy Vivan [guyvivan] — CC BY 2.0 and 4.0
+ldraw/parts/32013.dat — Lutz Uhlmann [El-Lutzo] — CC BY 2.0 and 4.0
+ldraw/parts/32016.dat — Lutz Uhlmann [El-Lutzo] — CC BY 2.0 and 4.0
+ldraw/parts/32018.dat — Remco Braak [remco1974] — CC BY 2.0 and 4.0
+ldraw/parts/32019.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/32028.dat — Remco Braak [remco1974] — CC BY 2.0 and 4.0
+ldraw/parts/32034.dat — Lutz Uhlmann [El-Lutzo] — CC BY 2.0 and 4.0
+ldraw/parts/32056.dat — Lutz Uhlmann [El-Lutzo] — CC BY 2.0 and 4.0
+ldraw/parts/32062.dat — Steve Bliss [sbliss] — CC BY 4.0
+ldraw/parts/32064c.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/32073.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/32123b.dat — J.C. Tchang [tchang] — CC BY 4.0
+ldraw/parts/32126.dat — Guy Vivan [guyvivan] — CC BY 2.0 and 4.0
+ldraw/parts/32184.dat — Jeff Boen [onyx] — CC BY 2.0 and 4.0
+ldraw/parts/32192.dat — Lutz Uhlmann [El-Lutzo] — CC BY 2.0 and 4.0
+ldraw/parts/32270.dat — Marc Klein [marckl] — CC BY 4.0
+ldraw/parts/32291.dat — Guy Vivan [guyvivan] — CC BY 2.0 and 4.0
+ldraw/parts/32293.dat — John Riley [jriley] — CC BY 2.0 and 4.0
+ldraw/parts/32324.dat — Marc Klein [marckl] — CC BY 4.0
+ldraw/parts/32449.dat — Guy Vivan [guyvivan] — CC BY 2.0 and 4.0
+ldraw/parts/3245c.dat — Stephan Meisinger [smr] — CC BY 2.0 and 4.0
+ldraw/parts/32494.dat — Donald Sutter [technog] — CC BY 4.0
+ldraw/parts/32523.dat — Tim Gould [timgould] — CC BY 4.0
+ldraw/parts/32524.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/32526.dat — Jonathan P. Brown — CC BY 2.0 and 4.0
+ldraw/parts/32530.dat — Michael Heidemann [mikeheide] — CC BY 4.0
+ldraw/parts/32557.dat — Donald Sutter [technog] — CC BY 4.0
+ldraw/parts/32828.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/32952.dat — Gerald Lasser [GeraldLasser] — CC BY 4.0
+ldraw/parts/33078.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/3326b.dat — James Jessiman — CC BY 4.0
+ldraw/parts/33299b.dat — Santeri Piippo [arezey] — CC BY 4.0
+ldraw/parts/33492.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/33909.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/34103.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/3460.dat — James Jessiman — CC BY 4.0
+ldraw/parts/35459.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/35480.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/35787.dat — Gerald Lasser [GeraldLasser] — CC BY 4.0
+ldraw/parts/3622.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3623.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3648b.dat — Remco Braak [remco1974] — CC BY 2.0 and 4.0
+ldraw/parts/3665a.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3665b.dat — Owen Burgoyne [C3POwen] — CC BY 4.0
+ldraw/parts/3666.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3673.dat — James Jessiman — CC BY 4.0
+ldraw/parts/36840.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/36841.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/3700.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3701.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3702.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3703.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3705.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3706.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3707.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3708.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3710.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3713.dat — James Jessiman — CC BY 4.0
+ldraw/parts/37352.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/3747b.dat — Max Martin Richter [MMR1988] — CC BY 4.0
+ldraw/parts/3749.dat — James Jessiman — CC BY 4.0
+ldraw/parts/37762.dat — Niklas Buchmann [NiklasB] — CC BY 2.0 and 4.0
+ldraw/parts/3795.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3832.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3895.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3899.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3937.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3938.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3941.dat — James Jessiman — CC BY 4.0
+ldraw/parts/3958.dat — James Jessiman — CC BY 4.0
+ldraw/parts/39793.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/4032a.dat — James Jessiman — CC BY 4.0
+ldraw/parts/4035.dat — James Jessiman — CC BY 4.0
+ldraw/parts/4070.dat — James Jessiman — CC BY 4.0
+ldraw/parts/41239.dat — Guy Vivan [guyvivan] — CC BY 2.0 and 4.0
+ldraw/parts/4162.dat — James Jessiman — CC BY 4.0
+ldraw/parts/41677.dat — Orion Pobursky [OrionP] — CC BY 4.0
+ldraw/parts/41682.dat — Gerald Lasser [GeraldLasser] — CC BY 4.0
+ldraw/parts/41740.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/41769.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/41769a.dat — Takeshi Takahashi [RainbowDolphin] — CC BY 4.0
+ldraw/parts/41770.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/41770a.dat — Takeshi Takahashi [RainbowDolphin] — CC BY 4.0
+ldraw/parts/42003.dat — Donald Sutter [technog] — CC BY 4.0
+ldraw/parts/4254.dat — Jeff Boen [onyx] — CC BY 2.0 and 4.0
+ldraw/parts/4255.dat — Jeff Boen [onyx] — CC BY 2.0 and 4.0
+ldraw/parts/4274.dat — James Jessiman — CC BY 4.0
+ldraw/parts/42924.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/43093.dat — Donald Sutter [technog] — CC BY 4.0
+ldraw/parts/43710.dat — Orion Pobursky [OrionP] — CC BY 4.0
+ldraw/parts/43711.dat — Orion Pobursky [OrionP] — CC BY 4.0
+ldraw/parts/4460a.dat — James Jessiman — CC BY 4.0
+ldraw/parts/44728.dat — Brent Jackson [bjackson] — CC BY 2.0 and 4.0
+ldraw/parts/4477.dat — James Jessiman — CC BY 4.0
+ldraw/parts/44861.dat — Vincent Messenet [Cheenzo] — CC BY 4.0
+ldraw/parts/44874.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/4490.dat — James Jessiman — CC BY 4.0
+ldraw/parts/4510.dat — James Jessiman — CC BY 4.0
+ldraw/parts/4519.dat — James Jessiman — CC BY 4.0
+ldraw/parts/4592.dat — Steve Bliss [sbliss] — CC BY 4.0
+ldraw/parts/4593.dat — James Jessiman — CC BY 4.0
+ldraw/parts/46189.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/46667.dat — Guy Vivan [guyvivan] — CC BY 2.0 and 4.0
+ldraw/parts/4733.dat — James Jessiman — CC BY 4.0
+ldraw/parts/4740.dat — James Jessiman — CC BY 4.0
+ldraw/parts/47457.dat — Edwin Pilobello [g_fly] — CC BY 4.0
+ldraw/parts/48336.dat — Guy Vivan [guyvivan] — CC BY 2.0 and 4.0
+ldraw/parts/4865b.dat — Rolf Osterthun [Rolf] — CC BY 4.0
+ldraw/parts/48729b.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/parts/50950.dat — Orion Pobursky [OrionP] — CC BY 4.0
+ldraw/parts/53454.dat — Andy Westrate [westrate] — CC BY 4.0
+ldraw/parts/54200.dat — Orion Pobursky [OrionP] — CC BY 4.0
+ldraw/parts/55013.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/572a.dat — Steve Bliss [sbliss] — CC BY 4.0
+ldraw/parts/57515.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/58176.dat — Michael Heidemann [mikeheide] — CC BY 4.0
+ldraw/parts/59426.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/59443.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/59900.dat — Michael Heidemann [mikeheide] — CC BY 4.0
+ldraw/parts/604547.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/604548.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/604549.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/604550.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/604551.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/604552.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/604553.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/604615.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/60470b.dat — Max Martin Richter [MMR1988] — CC BY 4.0
+ldraw/parts/60478.dat — Michael Heidemann [mikeheide] — CC BY 4.0
+ldraw/parts/60479.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/60483.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/60581.dat — Rolf Osterthun [Rolf] — CC BY 4.0
+ldraw/parts/60592.dat — Michael Heidemann [mikeheide] — CC BY 4.0
+ldraw/parts/60602.dat — Alex Taylor [anathema] — CC BY 4.0
+ldraw/parts/6081.dat — James Jessiman — CC BY 4.0
+ldraw/parts/60849.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/6091.dat — James Jessiman — CC BY 4.0
+ldraw/parts/61332.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/6134.dat — Chris Böhnke [KnightOfTarenta] — CC BY 4.0
+ldraw/parts/6141.dat — James Jessiman — CC BY 4.0
+ldraw/parts/61678.dat — Tim Gould [timgould] — CC BY 4.0
+ldraw/parts/6179.dat — James Jessiman — CC BY 4.0
+ldraw/parts/6180.dat — James Jessiman — CC BY 4.0
+ldraw/parts/62519.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/62520.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/63864.dat — Tim Gould [timgould] — CC BY 4.0
+ldraw/parts/63868.dat — Alex Taylor [anathema] — CC BY 4.0
+ldraw/parts/63965a.dat — N. W. Perry [Plastikean] — CC BY 4.0
+ldraw/parts/64453.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/65249.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/6536.dat — James Jessiman — CC BY 4.0
+ldraw/parts/6541.dat — James Jessiman — CC BY 4.0
+ldraw/parts/65578.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/6628.dat — William Howard [WilliamH] — CC BY 2.0 and 4.0
+ldraw/parts/6632.dat — Guy Vivan [guyvivan] — CC BY 2.0 and 4.0
+ldraw/parts/6636.dat — James Jessiman — CC BY 4.0
+ldraw/parts/66906.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/67810.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/69729.dat — Vincent Messenet [Cheenzo] — CC BY 4.0
+ldraw/parts/69819.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/7133.dat — Rene Rechthaler [Blechtaler] — CC BY 4.0
+ldraw/parts/71752.dat — Gerald Lasser [GeraldLasser] — CC BY 4.0
+ldraw/parts/73109.dat — Gerald Lasser [GeraldLasser] — CC BY 4.0
+ldraw/parts/73230.dat — Vincent Messenet [Cheenzo] — CC BY 4.0
+ldraw/parts/73562.dat — Vincent Messenet [Cheenzo] — CC BY 4.0
+ldraw/parts/73587p01.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/73825.dat — Gerald Lasser [GeraldLasser] — CC BY 4.0
+ldraw/parts/73831.dat — Gerald Lasser [GeraldLasser] — CC BY 4.0
+ldraw/parts/75904.dat — Owen Burgoyne [C3POwen] — CC BY 4.0
+ldraw/parts/77765.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/78258.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/78329.dat — Gerald Lasser [GeraldLasser] — CC BY 4.0
+ldraw/parts/79194.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/79389.dat — Gerald Lasser [GeraldLasser] — CC BY 4.0
+ldraw/parts/79756.dat — Gerald Lasser [GeraldLasser] — CC BY 4.0
+ldraw/parts/85861.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/85975.dat — Joerg Sommerer [Brickaneer] — CC BY 2.0 and 4.0
+ldraw/parts/85984.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/86652.dat — Santeri Piippo [arezey] — CC BY 4.0
+ldraw/parts/86876.dat — Max Martin Richter [MMR1988] — CC BY 4.0
+ldraw/parts/87079.dat — Tim Gould [timgould] — CC BY 4.0
+ldraw/parts/87083.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/87087.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/87609.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/87618.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/87994.dat — Chris Dee [cwdee] — CC BY 4.0
+ldraw/parts/89678.dat — Vincent Messenet [Cheenzo] — CC BY 4.0
+ldraw/parts/91988.dat — Owen Burgoyne [C3POwen] — CC BY 4.0
+ldraw/parts/92438.dat — Rolf Osterthun [Rolf] — CC BY 4.0
+ldraw/parts/92906.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/92947.dat — Joerg Sommerer [Brickaneer] — CC BY 2.0 and 4.0
+ldraw/parts/93273.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/93274.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/93609.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/94925.dat — J.C. Tchang [tchang] — CC BY 4.0
+ldraw/parts/98100.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/98138.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/98138pc4.dat — Ulrich Röder [UR] — CC BY 4.0
+ldraw/parts/98397.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/99206.dat — J.C. Tchang [tchang] — CC BY 4.0
+ldraw/parts/99207.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/99780.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/99781.dat — Tim Gould [timgould] — CC BY 4.0
+ldraw/parts/s/10314s01.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/s/1126s01.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/s/11477s01.dat — Owen Burgoyne [C3POwen] — CC BY 4.0
+ldraw/parts/s/14719s01.dat — Max Martin Richter [MMR1988] — CC BY 4.0
+ldraw/parts/s/15068s01.dat — Owen Burgoyne [C3POwen] — CC BY 4.0
+ldraw/parts/s/15100s01.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/s/15461s01.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/s/15535s02.dat — Max Martin Richter [MMR1988] — CC BY 4.0
+ldraw/parts/s/18671s01.dat — Vincent Messenet [Cheenzo] — CC BY 4.0
+ldraw/parts/s/22385s01.dat — Owen Burgoyne [C3POwen] — CC BY 4.0
+ldraw/parts/s/24246s01.dat — Owen Burgoyne [C3POwen] — CC BY 4.0
+ldraw/parts/s/24246s02.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/s/24299s01.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/s/2431s01.dat — Santeri Piippo [arezey] — CC BY 4.0
+ldraw/parts/s/26287s01.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/s/26287s02.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/s/2654as01.dat — Evert-Jan Boer [ejboer] — CC BY 4.0
+ldraw/parts/s/26603s01.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/s/2739as01.dat — Donald Sutter [technog] — CC BY 4.0
+ldraw/parts/s/28192s01.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/s/3001s01.dat — James Jessiman — CC BY 4.0
+ldraw/parts/s/3003s01.dat — Steffen [Steffen] — CC BY 4.0
+ldraw/parts/s/3003s02.dat — Owen Burgoyne [C3POwen] — CC BY 4.0
+ldraw/parts/s/3004s01.dat — James Jessiman — CC BY 4.0
+ldraw/parts/s/3005s01.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/parts/s/3009s01.dat — James Jessiman — CC BY 4.0
+ldraw/parts/s/3010s01.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/parts/s/3023bs01.dat — Massimo Maso [Sirio] — CC BY 4.0
+ldraw/parts/s/3024s01.dat — Tore Eriksson [Tore_Eriksson] — CC BY 4.0
+ldraw/parts/s/30363s01.dat — John Riley [jriley] — CC BY 2.0 and 4.0
+ldraw/parts/s/30395s01.dat — Michael Heidemann [mikeheide] — CC BY 4.0
+ldraw/parts/s/3039s01.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/parts/s/3062bs01.dat — Takeshi Takahashi [RainbowDolphin] — CC BY 4.0
+ldraw/parts/s/3068bs01.dat — Willy Tschager [Holly-Wood] — CC BY 4.0
+ldraw/parts/s/3069bs01.dat — Santeri Piippo [arezey] — CC BY 4.0
+ldraw/parts/s/3070bs01.dat — Chris Dee [cwdee] — CC BY 4.0
+ldraw/parts/s/32013s01.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/s/32019s01.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/s/32020s01.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/s/32064s01.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/s/32269s01.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/s/32269s02.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/s/32293s01.dat — Donald Sutter [technog] — CC BY 4.0
+ldraw/parts/s/32324s01.dat — Massimo Maso [Sirio] — CC BY 4.0
+ldraw/parts/s/3245cs01.dat — Damien Roux [Darats] — CC BY 4.0
+ldraw/parts/s/32523s01.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/s/32526s01.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/s/33299s01.dat — Santeri Piippo [arezey] — CC BY 4.0
+ldraw/parts/s/33492s01.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/s/34103s01.dat — Vincent Messenet [Cheenzo] — CC BY 4.0
+ldraw/parts/s/3460s01.dat — Massimo Maso [Sirio] — CC BY 4.0
+ldraw/parts/s/35787s01.dat — Gerald Lasser [GeraldLasser] — CC BY 4.0
+ldraw/parts/s/3622s01.dat — Takeshi Takahashi [RainbowDolphin] — CC BY 4.0
+ldraw/parts/s/3623s01.dat — Massimo Maso [Sirio] — CC BY 4.0
+ldraw/parts/s/3648s01.dat — Lance Hopenwasser [cavehop] — CC BY 2.0 and 4.0
+ldraw/parts/s/3648s02.dat — Lance Hopenwasser [cavehop] — CC BY 2.0 and 4.0
+ldraw/parts/s/3648s03.dat — Donald Sutter [technog] — CC BY 4.0
+ldraw/parts/s/3665as01.dat — Michael Heidemann [mikeheide] — CC BY 4.0
+ldraw/parts/s/3665bs01.dat — Owen Burgoyne [C3POwen] — CC BY 4.0
+ldraw/parts/s/3666s01.dat — Massimo Maso [Sirio] — CC BY 4.0
+ldraw/parts/s/3710s01.dat — Massimo Maso [Sirio] — CC BY 4.0
+ldraw/parts/s/37352s01.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/s/3899s01.dat — Gerald Lasser [GeraldLasser] — CC BY 4.0
+ldraw/parts/s/3938s01.dat — Chris Böhnke [KnightOfTarenta] — CC BY 4.0
+ldraw/parts/s/3941s01.dat — Gerald Lasser [GeraldLasser] — CC BY 4.0
+ldraw/parts/s/39793s01.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/s/4032s01.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/s/4035s01.dat — Vincent Messenet [Cheenzo] — CC BY 4.0
+ldraw/parts/s/4162s01.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/s/41770as01.dat — Takeshi Takahashi [RainbowDolphin] — CC BY 4.0
+ldraw/parts/s/43710s01.dat — Orion Pobursky [OrionP] — CC BY 4.0
+ldraw/parts/s/4460s01.dat — James Jessiman — CC BY 4.0
+ldraw/parts/s/4490s01.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/s/46667s01.dat — Guy Vivan [guyvivan] — CC BY 2.0 and 4.0
+ldraw/parts/s/4740s01.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/s/4865bs01.dat — Damien Roux [Darats] — CC BY 4.0
+ldraw/parts/s/50950s01.dat — Rene Rechthaler [Blechtaler] — CC BY 4.0
+ldraw/parts/s/51739s01.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/s/54200s01.dat — Orion Pobursky [OrionP] — CC BY 4.0
+ldraw/parts/s/57515s01.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/s/57515s02.dat — Jens Brühl [jb70] — CC BY 4.0
+ldraw/parts/s/604547s01.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/s/60483s01.dat — Jens Brühl [jb70] — CC BY 4.0
+ldraw/parts/s/60483s02.dat — Gerald Lasser [GeraldLasser] — CC BY 4.0
+ldraw/parts/s/60581s01.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/s/6081s01.dat — Takeshi Takahashi [RainbowDolphin] — CC BY 4.0
+ldraw/parts/s/61678s01.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/s/6179s01.dat — Vincent Messenet [Cheenzo] — CC BY 4.0
+ldraw/parts/s/6180s01.dat — Orion Pobursky [OrionP] — CC BY 4.0
+ldraw/parts/s/63864s01.dat — Ulrich Röder [UR] — CC BY 4.0
+ldraw/parts/s/6636s01.dat — Takeshi Takahashi [RainbowDolphin] — CC BY 4.0
+ldraw/parts/s/69729s01.dat — Vincent Messenet [Cheenzo] — CC BY 4.0
+ldraw/parts/s/75904s01.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/s/85984s01.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/s/87079s01.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/s/87082s01.dat — Philippe Hurbain [Philo] — CC BY 4.0
+ldraw/parts/s/92947s00.dat — Joerg Sommerer [Brickaneer] — CC BY 2.0 and 4.0
+ldraw/parts/s/93273s01.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/s/98100s01.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/s/98138s01.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/s/98138s02.dat — Magnus Forsberg [MagFors] — CC BY 4.0
+ldraw/parts/s/99206s01.dat — Max Martin Richter [MMR1988] — CC BY 4.0
+
+Additional library files
+ldraw/parts/24299.dat — Magnus Forsberg [MagFors] — Licensed under CC BY 4.0 : see CAreadme.txt
+
+Adaptation for this viewer
+The MPD was converted into indexed, smoothed meshes and reordered for individual placements, subassemblies, temporary supports, and manual pages. Modifications include a custom approximation of the engine wire by Codex, corrections to individual pieces, license plates, and two additional bonnet configurations reconstructed using the supplied manual. The original model and LDraw parts retain the attribution terms listed above.
+
+three
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+lucide
+ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+---
+
+The following Lucide icons are derived from the Feather project:
+
+airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
+
+The MIT License (MIT) (for the icons listed above)
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+n8ao
+Creative Commons Legal Code
+
+CC0 1.0 Universal
+
+    CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE
+    LEGAL SERVICES. DISTRIBUTION OF THIS DOCUMENT DOES NOT CREATE AN
+    ATTORNEY-CLIENT RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS
+    INFORMATION ON AN "AS-IS" BASIS. CREATIVE COMMONS MAKES NO WARRANTIES
+    REGARDING THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS
+    PROVIDED HEREUNDER, AND DISCLAIMS LIABILITY FOR DAMAGES RESULTING FROM
+    THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS PROVIDED
+    HEREUNDER.
+
+Statement of Purpose
+
+The laws of most jurisdictions throughout the world automatically confer
+exclusive Copyright and Related Rights (defined below) upon the creator
+and subsequent owner(s) (each and all, an "owner") of an original work of
+authorship and/or a database (each, a "Work").
+
+Certain owners wish to permanently relinquish those rights to a Work for
+the purpose of contributing to a commons of creative, cultural and
+scientific works ("Commons") that the public can reliably and without fear
+of later claims of infringement build upon, modify, incorporate in other
+works, reuse and redistribute as freely as possible in any form whatsoever
+and for any purposes, including without limitation commercial purposes.
+These owners may contribute to the Commons to promote the ideal of a free
+culture and the further production of creative, cultural and scientific
+works, or to gain reputation or greater distribution for their Work in
+part through the use and efforts of others.
+
+For these and/or other purposes and motivations, and without any
+expectation of additional consideration or compensation, the person
+associating CC0 with a Work (the "Affirmer"), to the extent that he or she
+is an owner of Copyright and Related Rights in the Work, voluntarily
+elects to apply CC0 to the Work and publicly distribute the Work under its
+terms, with knowledge of his or her Copyright and Related Rights in the
+Work and the meaning and intended legal effect of CC0 on those rights.
+
+1. Copyright and Related Rights. A Work made available under CC0 may be
+protected by copyright and related or neighboring rights ("Copyright and
+Related Rights"). Copyright and Related Rights include, but are not
+limited to, the following:
+
+  i. the right to reproduce, adapt, distribute, perform, display,
+     communicate, and translate a Work;
+ ii. moral rights retained by the original author(s) and/or performer(s);
+iii. publicity and privacy rights pertaining to a person's image or
+     likeness depicted in a Work;
+ iv. rights protecting against unfair competition in regards to a Work,
+     subject to the limitations in paragraph 4(a), below;
+  v. rights protecting the extraction, dissemination, use and reuse of data
+     in a Work;
+ vi. database rights (such as those arising under Directive 96/9/EC of the
+     European Parliament and of the Council of 11 March 1996 on the legal
+     protection of databases, and under any national implementation
+     thereof, including any amended or successor version of such
+     directive); and
+vii. other similar, equivalent or corresponding rights throughout the
+     world based on applicable law or treaty, and any national
+     implementations thereof.
+
+2. Waiver. To the greatest extent permitted by, but not in contravention
+of, applicable law, Affirmer hereby overtly, fully, permanently,
+irrevocably and unconditionally waives, abandons, and surrenders all of
+Affirmer's Copyright and Related Rights and associated claims and causes
+of action, whether now known or unknown (including existing as well as
+future claims and causes of action), in the Work (i) in all territories
+worldwide, (ii) for the maximum duration provided by applicable law or
+treaty (including future time extensions), (iii) in any current or future
+medium and for any number of copies, and (iv) for any purpose whatsoever,
+including without limitation commercial, advertising or promotional
+purposes (the "Waiver"). Affirmer makes the Waiver for the benefit of each
+member of the public at large and to the detriment of Affirmer's heirs and
+successors, fully intending that such Waiver shall not be subject to
+revocation, rescission, cancellation, termination, or any other legal or
+equitable action to disrupt the quiet enjoyment of the Work by the public
+as contemplated by Affirmer's express Statement of Purpose.
+
+3. Public License Fallback. Should any part of the Waiver for any reason
+be judged legally invalid or ineffective under applicable law, then the
+Waiver shall be preserved to the maximum extent permitted taking into
+account Affirmer's express Statement of Purpose. In addition, to the
+extent the Waiver is so judged Affirmer hereby grants to each affected
+person a royalty-free, non transferable, non sublicensable, non exclusive,
+irrevocable and unconditional license to exercise Affirmer's Copyright and
+Related Rights in the Work (i) in all territories worldwide, (ii) for the
+maximum duration provided by applicable law or treaty (including future
+time extensions), (iii) in any current or future medium and for any number
+of copies, and (iv) for any purpose whatsoever, including without
+limitation commercial, advertising or promotional purposes (the
+"License"). The License shall be deemed effective as of the date CC0 was
+applied by Affirmer to the Work. Should any part of the License for any
+reason be judged legally invalid or ineffective under applicable law, such
+partial invalidity or ineffectiveness shall not invalidate the remainder
+of the License, and in such case Affirmer hereby affirms that he or she
+will not (i) exercise any of his or her remaining Copyright and Related
+Rights in the Work or (ii) assert any associated claims and causes of
+action with respect to the Work, in either case contrary to Affirmer's
+express Statement of Purpose.
+
+4. Limitations and Disclaimers.
+
+ a. No trademark or patent rights held by Affirmer are waived, abandoned,
+    surrendered, licensed or otherwise affected by this document.
+ b. Affirmer offers the Work as-is and makes no representations or
+    warranties of any kind concerning the Work, express, implied,
+    statutory or otherwise, including without limitation warranties of
+    title, merchantability, fitness for a particular purpose, non
+    infringement, or the absence of latent or other defects, accuracy, or
+    the present or absence of errors, whether or not discoverable, all to
+    the greatest extent permissible under applicable law.
+ c. Affirmer disclaims responsibility for clearing rights of other persons
+    that may apply to the Work or any use thereof, including without
+    limitation any person's Copyright and Related Rights in the Work.
+    Further, Affirmer disclaims responsibility for obtaining any necessary
+    consents, permissions or other rights required for any use of the
+    Work.
+ d. Affirmer understands and acknowledges that Creative Commons is not a
+    party to this document and has no duty or obligation with respect to
+    this CC0 or use of the Work.
+postprocessing
+Copyright © 2015 Raoul van Rüschen
+
+This software is provided 'as-is', without any express or implied warranty. In
+no event will the authors be held liable for any damages arising from the use of
+this software.
+
+Permission is granted to anyone to use this software for any purpose, including
+commercial applications, and to alter it and redistribute it freely, subject to
+the following restrictions:
+
+1. The origin of this software must not be misrepresented; you must not claim
+   that you wrote the original software. If you use this software in a product,
+   an acknowledgment in the product documentation would be appreciated but is
+   not required.
+
+2. Altered source versions must be plainly marked as such, and must not be
+   misrepresented as being the original software.
+
+3. This notice may not be removed or altered from any source distribution.
+
+@fontsource-variable/inter
+Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter) Inter-Italic[opsz,wght].ttf: Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+@fontsource-variable/manrope
+Copyright 2019 The Manrope Project Authors (https://github.com/googlefonts/manrope)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
