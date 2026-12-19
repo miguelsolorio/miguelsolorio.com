@@ -1,0 +1,44 @@
+<svg width="104" height="104" viewBox="12 12 104 104" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Antigravity Usage">
+  <defs>
+    <linearGradient id="um_bg" x1="16" y1="12" x2="112" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#222736"/>
+      <stop offset="100%" stop-color="#11141C"/>
+    </linearGradient>
+    <linearGradient id="um_sheen" x1="64" y1="12" x2="64" y2="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="um_amber" x1="28" y1="44" x2="72" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#FACC15"/>
+    </linearGradient>
+    <linearGradient id="um_emerald" x1="28" y1="68" x2="96" y2="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="um_blue" x1="28" y1="92" x2="84" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="12" y="12" width="104" height="104" rx="26" fill="url(#um_bg)"/>
+  <rect x="12" y="12" width="104" height="104" rx="26" fill="url(#um_sheen)"/>
+  <rect x="13" y="13" width="102" height="102" rx="25" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+
+  <!-- Subtle live status indicator -->
+  <circle cx="96" cy="30" r="4.5" fill="#10D07A"/>
+  <circle cx="96" cy="30" r="8" fill="#10D07A" fill-opacity="0.22"/>
+
+  <!-- Bar 1 (Amber weekly quota) -->
+  <rect x="28" y="42" width="72" height="11" rx="5.5" fill="#FFFFFF" fill-opacity="0.14"/>
+  <rect x="28" y="42" width="38" height="11" rx="5.5" fill="url(#um_amber)"/>
+
+  <!-- Bar 2 (Emerald 5h quota) -->
+  <rect x="28" y="63" width="72" height="11" rx="5.5" fill="#FFFFFF" fill-opacity="0.14"/>
+  <rect x="28" y="63" width="62" height="11" rx="5.5" fill="url(#um_emerald)"/>
+
+  <!-- Bar 3 (Cyan-blue secondary pool) -->
+  <rect x="28" y="84" width="72" height="11" rx="5.5" fill="#FFFFFF" fill-opacity="0.14"/>
+  <rect x="28" y="84" width="50" height="11" rx="5.5" fill="url(#um_blue)"/>
+</svg>
