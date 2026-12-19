@@ -689,7 +689,7 @@ if (hobbiesLink) {
 }
 
 (function () {
-  document.querySelectorAll('#side-projects [data-game]').forEach(function (tile) {
+  document.querySelectorAll('.side-project[data-game]').forEach(function (tile) {
     tile.addEventListener('click', function () {
       if (window.siteGames) window.siteGames.play(tile.dataset.game, 'tile');
     });

@@ -99,7 +99,7 @@
 .cart.is-dragging .cart-body, .cart.is-flying .cart-body, .cart.cart-fly .cart-body, .cart.cart-sink .cart-body { transform: none; }
 .cart .cart-face { position: absolute; box-sizing: border-box; }
 .cart img { display: block; pointer-events: none; }
-#side-projects .cart .cart-label img { width: 100%; height: 100%; margin: 0; border-radius: 0; }
+.side-projects-grid .cart .cart-label img { width: 100%; height: 100%; margin: 0; border-radius: 0; }
 
 .cart .cart-front, .cart .cart-back { left: 0; top: 0; width: 112px; height: 104px; border-radius: 3px; backface-visibility: hidden; }
 .cart .cart-front {

@@ -4,7 +4,7 @@ description: "A 3D paintball game"
 date: 2026-12-13T12:00:00-08:00
 draft: false
 weight: 11
-project: "small"
+project: "game"
 cartridge: true
 thumbnail: "paintball-arena/app-icon.png"
 link: "https://miguelsolorio.com/projects/paintball-arena/"

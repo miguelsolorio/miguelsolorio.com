@@ -253,7 +253,7 @@
     }
   }
 
-  #side-projects {
+  .side-projects-grid {
     @apply grid;
     grid-template-columns: repeat(auto-fill, minmax(min(12.5rem, calc(50% - .5rem)), 1fr));
     gap: clamp(.625rem, 2vw, 1rem);
@@ -280,14 +280,14 @@
     appearance: none;
     cursor: pointer;
   }
-  #side-projects img {
+  .side-projects-grid img {
     @apply m-0;
     width: 3.5rem;
     height: 3.5rem;
     border-radius: .875rem;
     margin-inline: auto;
   }
-  #side-projects #brickplay img {
+  .side-projects-grid #brickplay img {
     border-radius: 0;
   }
   .side-project-title {

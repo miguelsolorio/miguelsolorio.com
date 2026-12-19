@@ -4,7 +4,7 @@ description: "A gothic action RPG game"
 date: 2026-09-05T10:00:00-07:00
 draft: false
 weight: 5
-project: "small"
+project: "game"
 thumbnail: "necromantle.png"
 link: "https://miguelsolorio.github.io/necromantle/"
 made_with: "Fable"

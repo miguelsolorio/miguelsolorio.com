@@ -44,7 +44,7 @@
     </div>
 
     <h2 class="section section--work section--side-projects">Projects</h2>
-    <div id="side-projects">
+    <div id="side-projects" class="side-projects-grid">
       {{ $ranked := slice }}
       {{ range where .Site.RegularPages "Params.project" "==" "small" }}
         {{ $metrics := index $.Site.Data.project_metrics .File.ContentBaseName }}
@@ -53,43 +53,15 @@
         {{ $ranked = $ranked | append (dict "page" . "metrics" $metrics "reach" $reach) }}
       {{ end }}
       {{ range sort $ranked "reach" "desc" }}
-        {{ $metrics := .metrics }}
-        {{ with .page }}
-          {{ if .Params.cartridge }}<div class="side-project-cart" data-cartridge-title="{{ .Title }}" data-cartridge-icon="{{ .Params.thumbnail | relURL }}" data-cartridge-link="{{ .Params.link }}">{{ end }}
-          {{ if .Params.game }}
-            <button
-              type="button"
-              id="{{ .File.ContentBaseName }}"
-              data-project-id="{{ .File.ContentBaseName }}"
-              data-game="{{ .Params.game }}"
-              class="side-project side-project--game"
-            >
-          {{ else }}
-            <a
-              id="{{ .File.ContentBaseName }}"
-              data-project-id="{{ .File.ContentBaseName }}"
-              class="side-project"
-              href="{{ .Params.link }}"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-          {{ end }}
-            <img src="{{ .Params.thumbnail | relURL }}" alt="">
-            <p class="side-project-title">{{ .Title }}</p>
-            <p class="side-project-description">{{ .Description }}</p>
-            {{ with .Params.made_with }}
-              <p class="side-project-model">{{ . }}</p>
-            {{ end }}
-            {{ with $metrics }}
-              <div class="side-project-metrics">
-                {{ partial "project-metric.html" .primary }}
-                <span class="side-project-metric-separator" aria-hidden="true"></span>
-                {{ partial "project-metric.html" .secondary }}
-              </div>
-            {{ end }}
-          {{ if .Params.game }}</button>{{ else }}</a>{{ end }}
-          {{ if .Params.cartridge }}</div>{{ end }}
-        {{ end }}
+        {{ partial "side-project-card.html" . }}
+      {{ end }}
+    </div>
+
+    <h2 class="section section--work section--side-projects section--games">Games</h2>
+    <div id="games" class="side-projects-grid">
+      {{ range where .Site.RegularPages "Params.project" "==" "game" }}
+        {{ $metrics := index $.Site.Data.project_metrics .File.ContentBaseName }}
+        {{ partial "side-project-card.html" (dict "page" . "metrics" $metrics) }}
       {{ end }}
     </div>
 

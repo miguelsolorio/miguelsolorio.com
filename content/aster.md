@@ -4,7 +4,7 @@ description: "A calm desert exploration game"
 date: 2026-11-11T10:00:00-08:00
 draft: false
 weight: 9
-project: "small"
+project: "game"
 cartridge: true
 thumbnail: "aster/app-icon.png"
 link: "https://miguelsolorio.com/projects/aster/"

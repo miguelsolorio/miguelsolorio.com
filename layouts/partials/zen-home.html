@@ -10,7 +10,17 @@
   <h2>Projects</h2>
   <dl>
     {{ range where .Site.RegularPages "Params.project" "==" "small" }}
-      {{ if not .Params.game }}
+      {{ if .Params.link }}
+        <dt><a href="{{ .Params.link }}" target="_blank" rel="noopener noreferrer">{{ .Title }}</a></dt>
+        <dd>{{ .Description }}{{ with .Params.made_with }} — {{ . }}{{ end }}</dd>
+      {{ end }}
+    {{ end }}
+  </dl>
+
+  <h2>Games</h2>
+  <dl>
+    {{ range where .Site.RegularPages "Params.project" "==" "game" }}
+      {{ if .Params.link }}
         <dt><a href="{{ .Params.link }}" target="_blank" rel="noopener noreferrer">{{ .Title }}</a></dt>
         <dd>{{ .Description }}{{ with .Params.made_with }} — {{ . }}{{ end }}</dd>
       {{ end }}
