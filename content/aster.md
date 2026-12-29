@@ -7,7 +7,7 @@ weight: 9
 project: "game"
 cartridge: true
 thumbnail: "aster/app-icon.png"
-link: "https://miguelsolorio.com/projects/aster/"
+link: "https://aster.miguelsolorio.com/"
 made_with: "Fable 5.2"
 
 # The card links out, so this page has no body to show. Keep it out of the
