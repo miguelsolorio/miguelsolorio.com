@@ -7,7 +7,7 @@ weight: 10
 project: "game"
 cartridge: true
 thumbnail: "hard-flip/app-icon.png"
-link: "https://miguelsolorio.com/projects/hard-flip/"
+link: "https://hardflip.miguelsolorio.com/"
 made_with: "Astra 6.3"
 _build:
   render: false
