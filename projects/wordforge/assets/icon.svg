@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<!--
+  Wordforge app icon, Sticker Box. 1024 x 1024, square, unmasked. See README.md.
+  Centre (512,512). Die-cut sticker: 660 x 660, corner radius 190, white border 40
+  (48 in the small master). Face 580 x 580, radius 150. Fold line x + y = 1452
+  (absolute), so the peeled corner and its mirrored flap meet on that diagonal.
+  W: monoline, stroke 100 (116 small), round caps and joins, outlined to a fill.
+  Stars: 5-point, inner ratio 0.5, aqua R 90 border 18, bubblegum R 72 border 16.
+  Shared ids across files: ground, sticker-shadow, sticker, die-cut, face, gloss,
+  glint, letter, w, peel, peel-shadow, peel-flap, stars, star-aqua, star-bubblegum.
+-->
+<title>Wordforge app icon</title>
+<desc>Sticker Box master. A lemon sticker with an ink W, a white die-cut border and a peeled corner, two star stickers, on grape. Square, unmasked.</desc>
+<rect id="ground" width="1024" height="1024" fill="#5B33D6"/>
+<g id="sticker-shadow"><path d="M372 204 H652 A190 190 0 0 1 842 394 V632 L610 864 H372 A190 190 0 0 1 182 674 V394 A190 190 0 0 1 372 204Z" fill="#1C1B4A" fill-opacity="0.32"/></g>
+<g id="sticker">
+<path id="die-cut" d="M372 182 H652 A190 190 0 0 1 842 372 V610 L610 842 H372 A190 190 0 0 1 182 652 V372 A190 190 0 0 1 372 182Z" fill="#FFFFFF"/>
+<path id="face" d="M372 222 H652 A150 150 0 0 1 802 372 V650 L650 802 H372 A150 150 0 0 1 222 652 V372 A150 150 0 0 1 372 222Z" fill="#FFD93D"/>
+<path id="gloss" d="M245.6 352 A128 128 0 0 1 372 244 H652 A128 128 0 0 1 778.4 352Z" fill="#FFFFFF" fill-opacity="0.5"/>
+<path id="glint" d="M300 310 Q307.4 348.6 346 356 Q307.4 363.4 300 402 Q292.6 363.4 254 356 Q292.6 348.6 300 310Z" fill="#FFFFFF"/>
+</g>
+<g id="letter"><path id="w" d="M322.5 433.5 L390.5 641.5 A50 50 0 0 0 484.7 643.8 L502 598.5 L519.3 643.8 A50 50 0 0 0 613.5 641.5 L681.5 433.5 A50 50 0 0 0 649.5 370.5 A50 50 0 0 0 586.5 402.5 L562.4 476.1 L548.7 440.2 A50 50 0 0 0 455.3 440.2 L441.6 476.1 L417.5 402.5 A50 50 0 0 0 354.5 370.5 A50 50 0 0 0 322.5 433.5Z" fill="#1C1B4A"/></g>
+<g id="peel">
+<path id="peel-shadow" d="M826.4 594.4 L784.4 594.4 A190 190 0 0 0 594.4 784.4 L594.4 826.4Z" fill="#1C1B4A" fill-opacity="0.22"/>
+<path id="peel-flap" d="M842 610 L800 610 A190 190 0 0 0 610 800 L610 842Z" fill="#EDE7FF"/>
+</g>
+<g id="stars">
+<g id="star-aqua">
+<path id="star-aqua-shadow" d="M735.5 211.6 L685.2 211 A18 18 0 0 0 670.5 239.8 L700.6 280.1 L684.5 327.7 A18 18 0 0 0 707.3 350.5 L754.9 334.4 L795.2 364.5 A18 18 0 0 0 824 349.8 L823.4 299.5 L864.4 270.5 A18 18 0 0 0 859.4 238.6 L811.3 223.7 L796.4 175.6 A18 18 0 0 0 764.5 170.6 L735.5 211.6 Z" fill="#1C1B4A" fill-opacity="0.32"/>
+<path id="star-aqua-border" d="M735.5 200.6 L685.2 200 A18 18 0 0 0 670.5 228.8 L700.6 269.1 L684.5 316.7 A18 18 0 0 0 707.3 339.5 L754.9 323.4 L795.2 353.5 A18 18 0 0 0 824 338.8 L823.4 288.5 L864.4 259.5 A18 18 0 0 0 859.4 227.6 L811.3 212.7 L796.4 164.6 A18 18 0 0 0 764.5 159.6 L735.5 200.6 Z" fill="#FFFFFF"/>
+<path id="star-aqua-fill" d="M779.2 170 L797 227 L854 244.8 L805.2 279.3 L806 339 L758.1 303.3 L701.5 322.5 L720.7 265.9 L685 218 L744.7 218.8Z" fill="#3DDCF0"/>
+</g>
+<g id="star-bubblegum">
+<path id="star-bubblegum-shadow" d="M207.8 754.4 L175.7 777.2 A16 16 0 0 0 180.2 805.5 L217.8 817.2 L229.5 854.8 A16 16 0 0 0 257.8 859.3 L280.6 827.2 L320 827.7 A16 16 0 0 0 333 802.1 L309.4 770.5 L322.1 733.2 A16 16 0 0 0 301.8 712.9 L264.5 725.6 L232.9 702 A16 16 0 0 0 207.3 715 L207.8 754.4 Z" fill="#1C1B4A" fill-opacity="0.32"/>
+<path id="star-bubblegum-border" d="M207.8 743.4 L175.7 766.2 A16 16 0 0 0 180.2 794.5 L217.8 806.2 L229.5 843.8 A16 16 0 0 0 257.8 848.3 L280.6 816.2 L320 816.7 A16 16 0 0 0 333 791.1 L309.4 759.5 L322.1 722.2 A16 16 0 0 0 301.8 701.9 L264.5 714.6 L232.9 691 A16 16 0 0 0 207.3 704 L207.8 743.4 Z" fill="#FFFFFF"/>
+<path id="star-bubblegum-fill" d="M223.3 703.8 L261.7 732.4 L306.9 717.1 L291.6 762.3 L320.2 800.7 L272.4 800 L244.8 839.1 L230.6 793.4 L184.9 779.2 L224 751.6Z" fill="#FF7EB6"/>
+</g>
+</g>
+</svg>

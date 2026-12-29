@@ -1,0 +1,21 @@
+/* Wordforge pages. Colours follow the app's brand tokens (sky page, grape accent). */
+@font-face { font-family: Fredoka; src: url("Fredoka.ttf"); font-weight: 300 700; font-display: swap; }
+:root { color-scheme: light dark; --page: #eef6ff; --card: #fff; --ink: #1c1b4a; --muted: #50507a; --accent: #5b33d6; --line: #c9d8ee; }
+@media (prefers-color-scheme: dark) { :root { --page: #17143a; --card: #241f55; --ink: #fff7fb; --muted: #bdb8e3; --accent: #b9a2ff; --line: #3a3478; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+header { display: flex; align-items: center; gap: .75rem; margin-bottom: 2rem; }
+header img { width: 3rem; height: 3rem; border-radius: 22%; }
+header a { font: 700 1.5rem/1 Fredoka, sans-serif; color: var(--ink); text-decoration: none; }
+h1, h2 { font-family: Fredoka, sans-serif; font-weight: 700; line-height: 1.15; text-wrap: balance; }
+h1 { font-size: 2.25rem; margin: 0 0 .5rem; }
+h2 { font-size: 1.35rem; margin: 2rem 0 .25rem; }
+p, ul { margin: .5rem 0; }
+a { color: var(--accent); }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.lead { font-size: 1.15rem; color: var(--muted); }
+.muted { color: var(--muted); }
+.banner { display: block; width: 100%; height: auto; border-radius: 1rem; margin: 1.5rem 0; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 1rem; padding: 1rem 1.25rem; margin: 1rem 0; }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .95rem; display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }

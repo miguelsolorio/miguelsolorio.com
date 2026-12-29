@@ -22,3 +22,12 @@ To add a repo:
        FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
        FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
    ```
+
+## Pages kept in this repo
+
+Wordforge has no GitHub repository to deploy from, so its public pages (home,
+privacy policy, support) live in `projects/wordforge/` here.
+`.github/workflows/deploy-wordforge.yml` uploads that folder to
+`/projects/wordforge/` with the site's own FTP account when it changes on
+`master`. Hugo does not read the folder. Preview it with
+`python3 -m http.server -d projects/wordforge 8123`.

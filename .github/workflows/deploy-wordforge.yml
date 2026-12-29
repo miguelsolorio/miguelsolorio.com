@@ -1,0 +1,56 @@
+name: Deploy Wordforge pages
+
+# The Wordforge app's public pages (home, privacy policy, support), which the app stores link to.
+# Wordforge has no GitHub repository to deploy from, so its pages live here in projects/wordforge/
+# and this workflow uploads that folder to /projects/wordforge/. Hugo never reads the folder, and
+# the site deploy's manifest does not track it, so neither deploy touches the other.
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'projects/wordforge/**'
+      - '.github/workflows/deploy-wordforge.yml'
+
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Connect and list changes without uploading anything'
+        type: boolean
+        default: false
+
+concurrency:
+  group: deploy-project-wordforge
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Verify pages
+        run: |
+          for page in index.html privacy/index.html support/index.html; do
+            test -f "projects/wordforge/$page" || { echo "::error::projects/wordforge/$page missing"; exit 1; }
+          done
+
+      - name: Deploy
+        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          port: 21
+          local-dir: ./projects/wordforge/
+          server-dir: ./miguelsolorio/projects/wordforge/
+          dry-run: ${{ inputs.dry_run == true }}
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/.DS_Store
+          timeout: 600000
+          log-level: standard
