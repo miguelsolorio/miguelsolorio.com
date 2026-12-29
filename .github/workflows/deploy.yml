@@ -1,4 +1,6 @@
-name: Deploy
+name: Verify portfolio build
+
+# Cloudflare Pages publishes directly from GitHub.
 
 on:
   push:
@@ -6,22 +8,17 @@ on:
 
   workflow_call:
 
-  schedule:
-    - cron: "43 13 * * *"
-
   workflow_dispatch:
-    inputs:
-      dry_run:
-        description: 'Connect and list changes without uploading anything'
-        type: boolean
-        default: false
+
+permissions:
+  contents: read
 
 concurrency:
   group: deploy-production
   cancel-in-progress: false
 
 jobs:
-  deploy:
+  verify:
     runs-on: ubuntu-latest
     timeout-minutes: 60
 
@@ -48,25 +45,3 @@ jobs:
         run: |
           test -f public/index.html || { echo "::error::public/index.html missing"; exit 1; }
           echo "Built $(find public -type f | wc -l) files, $(du -sh public | cut -f1)"
-
-      - name: Deploy
-        uses: SamKirkland/FTP-Deploy-Action@v4.4.0
-        with:
-          server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
-          protocol: ftps
-          port: 21
-          local-dir: ./public/
-          server-dir: ./miguelsolorio/
-          dry-run: ${{ inputs.dry_run == true }}
-          exclude: |
-            **/.git*
-            **/.git*/**
-            **/node_modules/**
-            **/.DS_Store
-            **/.htaccess
-            **/.well-known/**
-            cgi-bin/**
-          timeout: 600000
-          log-level: standard
