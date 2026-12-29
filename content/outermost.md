@@ -7,7 +7,7 @@ weight: 9
 project: "game"
 cartridge: true
 thumbnail: "outermost/app-icon.png"
-link: "https://miguelsolorio.com/projects/outermost/"
+link: "https://outermost.miguelsolorio.com/"
 made_with: "Opus 5.5"
 
 # The card links out, so this page has no body to show. Keep it out of the
