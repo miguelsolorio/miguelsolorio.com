@@ -7,7 +7,7 @@ weight: 6
 project: "game"
 cartridge: true
 thumbnail: "hallowmere/app-icon.png"
-link: "https://miguelsolorio.com/projects/hallowmere/"
+link: "https://hallowmere.miguelsolorio.com/"
 made_with: "Astra"
 
 # The card links out, so this page has no body to show. Keep it out of the
