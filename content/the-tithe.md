@@ -7,7 +7,7 @@ weight: 8
 project: "game"
 cartridge: true
 thumbnail: "the-tithe/app-icon.png"
-link: "https://miguelsolorio.com/projects/the-tithe/"
+link: "https://thetithe.miguelsolorio.com/"
 made_with: "Opus 5.5"
 
 # The card links out, so this page has no body to show. Keep it out of the
