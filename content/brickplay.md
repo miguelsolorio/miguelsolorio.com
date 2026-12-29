@@ -6,7 +6,7 @@ draft: false
 weight: 12
 project: "small"
 thumbnail: "brickplay.png"
-link: "https://miguelsolorio.com/projects/brickplay/"
+link: "https://brickplay.miguelsolorio.com/"
 made_with: "Astra 6.3"
 _build:
   render: false
