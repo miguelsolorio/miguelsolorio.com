@@ -7,7 +7,7 @@ weight: 11
 project: "game"
 cartridge: true
 thumbnail: "paintball-arena/app-icon.png"
-link: "https://miguelsolorio.com/projects/paintball-arena/"
+link: "https://paintballarena.miguelsolorio.com/"
 made_with: "Made by Luca"
 _build:
   render: false
