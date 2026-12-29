@@ -7,7 +7,7 @@ weight: 9
 project: "game"
 cartridge: true
 thumbnail: "upside-down/app-icon.png"
-link: "https://miguelsolorio.com/projects/upside-down-campaign/"
+link: "https://upsidedown.miguelsolorio.com/"
 made_with: "Sonnet 5.5"
 
 _build:
