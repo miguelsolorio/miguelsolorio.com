@@ -2,8 +2,8 @@
 /projects/hard-flip/* https://hardflip.miguelsolorio.com/:splat 302
 /projects/aster https://aster.miguelsolorio.com/ 302
 /projects/aster/* https://aster.miguelsolorio.com/:splat 302
-/projects/paintball-arena https://paintballarena.miguelsolorio.com/ 302
-/projects/paintball-arena/* https://paintballarena.miguelsolorio.com/:splat 302
+/projects/paintball-arena https://lucasolorio.com/paintball/ 302
+/projects/paintball-arena/* https://lucasolorio.com/paintball/:splat 302
 /projects/the-tithe https://thetithe.miguelsolorio.com/ 302
 /projects/the-tithe/* https://thetithe.miguelsolorio.com/:splat 302
 /projects/nightfall https://nightfall.miguelsolorio.com/ 302

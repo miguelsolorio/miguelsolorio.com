@@ -10,7 +10,6 @@ Cloudflare Pages builds each project from its own GitHub repository. GitHub Acti
 | nightfall | nightfall.miguelsolorio.com |
 | hallowmere | hallowmere.miguelsolorio.com |
 | aster | aster.miguelsolorio.com |
-| paintball-arena | paintballarena.miguelsolorio.com |
 | brickplay | brickplay.miguelsolorio.com |
 | upside-down-campaign | upsidedown.miguelsolorio.com |
 
