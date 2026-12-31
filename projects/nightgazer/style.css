@@ -1,0 +1,28 @@
+/* Nightgazer pages: near-black sky, warm starlight accent. */
+:root { color-scheme: dark; --page: #04060a; --ink: #f1efe8; --muted: #b4b6c2; --accent: #f3c98b; --line: #262a38; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; color: var(--ink); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background:
+    radial-gradient(1px 1px at 12% 40px, #fff9, transparent),
+    radial-gradient(1.5px 1.5px at 27% 150px, #ffffffb0, transparent),
+    radial-gradient(1px 1px at 41% 70px, #fff8, transparent),
+    radial-gradient(1px 1px at 58% 190px, #fff7, transparent),
+    radial-gradient(2px 2px at 71% 60px, #f3c98bcc, transparent),
+    radial-gradient(1px 1px at 86% 130px, #fff9, transparent),
+    radial-gradient(1px 1px at 94% 30px, #fff7, transparent),
+    linear-gradient(#0d1330, #04060a 420px) no-repeat, var(--page);
+}
+main { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+header { margin-bottom: 3rem; }
+header a { font-weight: 650; font-size: 1.25rem; letter-spacing: .01em; color: var(--ink); text-decoration: none; }
+h1, h2 { line-height: 1.2; font-weight: 650; text-wrap: balance; }
+h1 { font-size: 2.25rem; margin: 0 0 .5rem; }
+h2 { font-size: 1.25rem; margin: 2rem 0 .25rem; }
+p, ul { margin: .5rem 0; }
+ul { padding-left: 1.25rem; }
+a { color: var(--accent); }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.lead { font-size: 1.15rem; color: var(--muted); }
+.muted { color: var(--muted); }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .95rem; display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }

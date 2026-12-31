@@ -23,3 +23,7 @@ Cloudflare Pages builds each project from its own GitHub repository. GitHub Acti
 ## Wordforge
 
 The portfolio Pages build includes `projects/wordforge/` at its existing path. GitHub Actions checks the home, privacy and support pages. Preview locally with `python3 -m http.server -d projects/wordforge 8123`.
+
+## Nightgazer
+
+`projects/nightgazer/` holds the app's public home, privacy and support pages, which the app stores link to. A Pages project of its own, connected to this repository, serves that folder at nightgazer.miguelsolorio.com: production branch `master`, no build command, output directory `projects/nightgazer`. Keep the privacy text the same as `privacy.ts` in the app. Preview locally with `python3 -m http.server -d projects/nightgazer 8124`.
