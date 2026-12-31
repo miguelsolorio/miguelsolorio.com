@@ -1,32 +1,49 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nightgazer</title>
-<meta name="description" content="What you can see in the sky tonight, whether it will be clear, and where the darkest sky near you is.">
-<meta name="theme-color" content="#0d1330">
-<link rel="stylesheet" href="/style.css">
-</head>
-<body>
-<main>
-<header><a href="/">Nightgazer</a></header>
-<h1>What’s up tonight?</h1>
-<p class="lead">Nightgazer shows what you can see in the sky tonight, whether it will be clear, and where the darkest sky near you is.</p>
-<h2>What can I see tonight?</h2>
-<p>The Moon, the planets and the best stars, clusters, nebulae and galaxies above your horizon, with when each is up and where to look.</p>
-<h2>Will it be clear?</h2>
-<p>A plain verdict for tonight and the best hours to go out, with cloud, moonlight and twilight hour by hour.</p>
-<h2>Where is it dark?</h2>
-<p>A map of light pollution around you, with the darkest spots you can reach and tonight’s cloud over them.</p>
-<h2>Private by design</h2>
-<p>No account, no adverts, no tracking. Sharing your location is optional. <a href="/privacy.html">Read the privacy page</a>.</p>
-<footer>
-<a href="/">Nightgazer</a>
-<a href="/privacy.html">Privacy</a>
-<a href="/support.html">Support</a>
-<span>© 2026 Miguel Solorio</span>
-</footer>
-</main>
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="What you can see in the sky tonight, whether it will be clear, and where the darkest sky near you is.">
+    <meta name="theme-color" content="#04060A">
+    <title>Nightgazer</title>
+    <!-- The react-native-web style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <!-- Red mode saved on: black from the first paint. `src/storage.ts` writes this key. -->
+    <script>
+      try {
+        if (localStorage.getItem('nightgazer:red') === 'true') {
+          document.documentElement.className = 'red';
+          document.querySelector('meta[name="theme-color"]').content = '#000000';
+        }
+      } catch {}
+    </script>
+    <style id="expo-reset">
+      :root {
+        color-scheme: dark;
+      }
+      html,
+      body {
+        height: 100%;
+      }
+      /* Screens scroll with ScrollView, not the body. */
+      body {
+        overflow: hidden;
+        background-color: #04060A;
+      }
+      html.red body {
+        background-color: #000000;
+      }
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+  <link rel="icon" href="/favicon.ico"/></head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+  <script src="/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/_expo/static/js/web/__common-68bb09009296d46bf58a214abfc32a31.js" defer></script><script src="/_expo/static/js/web/entry-c89da332d5f47ca4b8e4127f53b9b70a.js" defer></script>
 </body>
 </html>
